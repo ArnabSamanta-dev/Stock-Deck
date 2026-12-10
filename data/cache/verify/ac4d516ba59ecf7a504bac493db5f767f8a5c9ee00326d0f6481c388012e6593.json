@@ -1,0 +1,12 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "sentence_ids": [],
+  "reason": "The provided passages do not contain any information regarding the deposit growth of HDFCBANK.NS.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.5-flash-lite",
+  "llm_unavailable": false
+}

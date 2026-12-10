@@ -1,0 +1,11 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "reason": "The evidence passage contains market data for ^NSEI and makes no mention of Alert 3.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.6-flash",
+  "llm_unavailable": false
+}

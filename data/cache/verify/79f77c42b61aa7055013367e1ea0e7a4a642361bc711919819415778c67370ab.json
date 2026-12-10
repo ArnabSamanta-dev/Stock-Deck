@@ -1,0 +1,14 @@
+{
+  "verdict": "contradicts",
+  "supporting_quote": "Accordingly, the MPC voted to increase the policy repo rate by 50 basis points to 6.00 per cent.",
+  "passage_ref": "rbi_mpc_2026_12_04:p7",
+  "sentence_ids": [
+    "S3"
+  ],
+  "reason": "The evidence states that the MPC increased the policy repo rate by 50 basis points to 6.00 per cent, not 6.50 per cent.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.5-flash-lite",
+  "llm_unavailable": false
+}

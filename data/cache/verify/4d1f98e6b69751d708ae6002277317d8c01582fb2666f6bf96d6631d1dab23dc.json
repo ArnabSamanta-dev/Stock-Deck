@@ -1,0 +1,11 @@
+{
+  "verdict": "supports",
+  "supporting_quote": "The MPC increased the policy repo rate to 6.00 per cent",
+  "passage_ref": "rbi_test_doc:p1",
+  "reason": "Confirmed by RBI.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "mock-gemini-fast",
+  "llm_unavailable": false
+}

@@ -1,0 +1,26 @@
+{
+  "doc": {
+    "doc_id": "nse_ca_reliance_2026",
+    "title": "NSE Corporate Actions 2026 — RELIANCE (get_corporate_actions)",
+    "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp",
+    "publisher": "NSE",
+    "tier": "tier1_official",
+    "retrieved_at": "2026-12-10T04:41:29.646406+00:00",
+    "published_at": "2026-06-05",
+    "ticker": null,
+    "filename": null,
+    "source_type": "exchange_corporate_action"
+  },
+  "passages": [
+    {
+      "doc_id": "nse_ca_reliance_2026",
+      "passage_id": "p1",
+      "text": "NSE Corporate Action for RELIANCE (RELIANCE.NS): DIVIDEND on ex-date 2026-06-05, purpose: Dividend - Rs 6 Per Share (adjustmentFactor=1.0).",
+      "char_span": [
+        0,
+        139
+      ],
+      "page": null
+    }
+  ]
+}

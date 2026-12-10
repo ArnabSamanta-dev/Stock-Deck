@@ -1,0 +1,11 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "reason": "The evidence passages report past repo rate increases to 5.50 per cent and 6.00 per cent, but contain no information regarding a repo rate increase to 6.50 per cent in the next quarter.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.6-flash",
+  "llm_unavailable": false
+}

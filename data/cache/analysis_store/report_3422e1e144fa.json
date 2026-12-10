@@ -1,0 +1,334 @@
+{
+  "run_id": "3422e1e144fa",
+  "ticker": "SUNPHARMA.NS",
+  "benchmark": "^NSEI",
+  "horizon_weeks": 4,
+  "guardrails": {
+    "paper_trading_only": true,
+    "educational_only": true,
+    "not_sebi_registered": true,
+    "no_guaranteed_returns": true,
+    "disclaimer": "Paper trading and educational research only. Not SEBI-registered investment advice. No guaranteed or assured returns; past performance is not indicative of future results."
+  },
+  "fact_sheet_summary": {
+    "sheet_hash": "ae85e60bba7b4a2e",
+    "total_facts": 30,
+    "coverage": {
+      "total_facts": 30,
+      "by_source_type": {
+        "market_data": 11,
+        "company_results_excerpt": 2,
+        "official_document_excerpt": 6,
+        "vendor_fundamental_data": 11
+      },
+      "has_tier1_company_results": true,
+      "has_vendor_only_fundamentals": false
+    },
+    "data_freshness": {
+      "market_source": "nse_mcp",
+      "history_source": "nse_mcp",
+      "fetched_at": "2026-12-10T04:48:45.896877+00:00",
+      "latest_bar_date": "2026-12-09",
+      "is_stale": false,
+      "freshness_note": "Live history from nse_mcp fetched at 2026-12-10T04:48:45.896877+00:00; NSE bhavcopy prices are unadjusted; NSE cm market-data quote is delayed ~1-3 minutes."
+    }
+  },
+  "feed_audit": null,
+  "debate": [
+    {
+      "agent": "BullAgent",
+      "stance": "bullish",
+      "arguments": [
+        {
+          "text": "Sun Pharmaceutical Industries Ltd. reported solid financial performance with EBITDA at Rs. 47,439 million, up 4.8%, and net profit showing a growth of 11.0% to Rs. 312,836 million alongside strong Global Innovative Medicines sales standing at US$ 707 million, up 9.8%.",
+          "fact_ids": [
+            "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_3",
+            "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_5"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "SUNPHARMA.NS exhibits a low beta of 0.51 relative to ^NSEI, providing a defensive characteristic during a monetary tightening cycle where the RBI policy repo rate was increased to 6.00 per cent.",
+          "fact_ids": [
+            "market:SUNPHARMA.NS:2026-12-09:beta",
+            "rbi_mpc_2026_12_04:p4"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_risks": [
+        "SUNPHARMA.NS 50-day vs 200-day moving average trend is bearish.",
+        "SUNPHARMA.NS 4-week relative strength vs ^NSEI is -1.96% and 12-week relative strength vs ^NSEI is -6.93%."
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    },
+    {
+      "agent": "BearAgent",
+      "stance": "bearish",
+      "arguments": [
+        {
+          "text": "SUNPHARMA.NS exhibits a bearish trend with its 50-day moving average compared to the 200-day moving average, alongside a 4-week relative strength of -1.96% and a 12-week relative strength of -6.93% versus ^NSEI.",
+          "fact_ids": [
+            "market:SUNPHARMA.NS:2026-12-09:trend_50_200",
+            "market:SUNPHARMA.NS:2026-12-09:rel_strength_4w",
+            "market:SUNPHARMA.NS:2026-12-09:rel_strength_12w"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "Adverse macroeconomic monetary tightening by the RBI impacting growth and financial conditions.",
+        "Underperformance against the broader Nifty 50 index as shown by negative relative strength over multiple horizons.",
+        "Execution risks tied to the existing bearish 50-day versus 200-day moving average trend."
+      ],
+      "dropped_arguments": [
+        {
+          "text": "Macroeconomic rate sensitivity is evident as the Reserve Bank of India MPC voted to increase the policy repo rate by 50 bps to 6.00 per cent, alongside a stance of calibrated tightening.",
+          "fact_ids": [
+            "rbi_mpc_2026-12-04:p4",
+            "rbi_mpc_2026-12-04:p7"
+          ],
+          "reason": "unknown_fact_ids:rbi_mpc_2026-12-04:p4,rbi_mpc_2026-12-04:p7"
+        }
+      ],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    },
+    {
+      "agent": "ForensicSkepticAgent",
+      "stance": "skeptic",
+      "arguments": [
+        {
+          "text": "SUNPHARMA.NS exhibits a bearish 50-day versus 200-day moving average trend, accompanied by a 4-week relative strength of -1.96% against the benchmark ^NSEI.",
+          "fact_ids": [
+            "market:SUNPHARMA.NS:2026-12-09:trend_50_200",
+            "market:SUNPHARMA.NS:2026-12-09:rel_strength_4w"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Vendor valuation metrics such as trailing P/E and forward P/E are unofficial and originate from tier3 vendor data sources, necessitating caution regarding unverified figures.",
+          "fact_ids": [
+            "vendor_yfinance_sunpharma:trailingPE",
+            "vendor_yfinance_sunpharma:forwardPE"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_risks": [
+        "Macroeconomic tightening through RBI policy repo rate hikes up to 6.00 per cent.",
+        "Persistent underperformance relative to the benchmark ^NSEI indicated by negative 4-week and 12-week relative strength figures.",
+        "Reliance on unverified tier3 vendor fundamental metrics for valuation assessments."
+      ],
+      "dropped_arguments": [
+        {
+          "text": "The Reserve Bank of India's Monetary Policy Committee decided to increase the policy repo rate by 50 basis points to 6.00 per cent, which introduces broader macroeconomic tightening and potential headwinds for equity valuations.",
+          "fact_ids": [
+            "rbi_mpc_2026-12-04:p4",
+            "rbi_mpc_2026-12-04:p7"
+          ],
+          "reason": "unknown_fact_ids:rbi_mpc_2026-12-04:p4,rbi_mpc_2026-12-04:p7"
+        }
+      ],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    }
+  ],
+  "verdict": {
+    "direction": "neutral",
+    "judge_probability": 0.46,
+    "rationale": "Sun Pharmaceutical Industries Ltd displays strong fundamental earnings growth with robust EBITDA and global innovative medicines sales, alongside defensive characteristics such as a low beta of 0.51. However, technical indicators show a bearish 50-day versus 200-day moving average trend and negative relative strength against the Nifty 50 benchmark over a 4-week and 12-week horizon. Macroeconomic headwinds from monetary tightening by the RBI further temper immediate outperformance potential.",
+    "rationale_fact_ids": [
+      "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_3",
+      "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_5",
+      "market:SUNPHARMA.NS:2026-12-09:beta",
+      "market:SUNPHARMA.NS:2026-12-09:trend_50_200",
+      "market:SUNPHARMA.NS:2026-12-09:rel_strength_4w",
+      "market:SUNPHARMA.NS:2026-12-09:rel_strength_12w",
+      "rbi_mpc_2026_12_04:p4"
+    ],
+    "key_drivers": [
+      {
+        "driver": "Solid financial performance with growing EBITDA and Global Innovative Medicines sales",
+        "fact_ids": [
+          "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_3",
+          "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_5"
+        ]
+      },
+      {
+        "driver": "Bearish intermediate moving average trend and negative relative strength versus Nifty 50",
+        "fact_ids": [
+          "market:SUNPHARMA.NS:2026-12-09:trend_50_200",
+          "market:SUNPHARMA.NS:2026-12-09:rel_strength_4w",
+          "market:SUNPHARMA.NS:2026-12-09:rel_strength_12w"
+        ]
+      },
+      {
+        "driver": "Defensive beta profile offsetting broader macroeconomic monetary tightening",
+        "fact_ids": [
+          "market:SUNPHARMA.NS:2026-12-09:beta",
+          "rbi_mpc_2026_12_04:p4"
+        ]
+      }
+    ],
+    "what_would_change_my_mind": [
+      "Reversal of the 50-day and 200-day moving average trend to bullish",
+      "Consistent positive relative strength improvement against the ^NSEI benchmark over multi-week windows",
+      "Clearer validation of fundamental vendor ratios through verified tier1 sources"
+    ],
+    "uncertainty_flags": [
+      "Reliance on unofficial tier3 vendor data for valuation metrics",
+      "Unadjusted historical price series and missing intraday tick data",
+      "Ongoing monetary tightening and policy repo rate adjustments by the RBI impacting broader financial conditions"
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "llm_used": true
+  },
+  "forecast": {
+    "question": "Probability that SUNPHARMA.NS's price return over the next 4 weeks exceeds the Nifty 50 (^NSEI) price return over the same period",
+    "final_probability": 0.4557,
+    "direction": "underperform",
+    "components": {
+      "judge_probability": 0.46,
+      "quant_probability": 0.4514,
+      "weights": {
+        "judge": 0.5,
+        "quant": 0.5
+      },
+      "evidence_shrink_factor": 1.0,
+      "final_probability": 0.4557,
+      "clamp_range": [
+        0.35,
+        0.65
+      ],
+      "notes": [
+        "Quant component is a transparent heuristic (not a trained model), clamped to [0.40, 0.60].",
+        "4w RS (-1.96%) -> -0.0078",
+        "12w RS (-6.93%) -> -0.0208",
+        "MA trend (bearish) -> -0.0200",
+        "Blended 0.50*judge(0.4600) + 0.50*quant(0.4514) = 0.4557."
+      ]
+    },
+    "horizon_weeks": 4,
+    "issued_at": "2026-12-10T04:50:04.872237+00:00",
+    "benchmark_level_at_issue": 25963.35,
+    "ticker_price_at_issue": 1937.1,
+    "price_basis": "unadjusted price return, dividends ignored"
+  },
+  "claims": [
+    {
+      "claim": "Solid financial performance with growing EBITDA and Global Innovative Medicines sales",
+      "fact_ids": [
+        "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_3",
+        "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_5"
+      ],
+      "verbatim_excerpt": "• EBITDA at Rs. 47,439 million, up 4.8%. EBITDA margin at 29.3%. • Profit before exceptional items and tax was Rs 44,282 million, up 6.3%. • Net profit was Rs.",
+      "url": "inbox://SUNPHARMA.NS__results_press_release__2026-10-30.pdf"
+    },
+    {
+      "claim": "Bearish intermediate moving average trend and negative relative strength versus Nifty 50",
+      "fact_ids": [
+        "market:SUNPHARMA.NS:2026-12-09:trend_50_200",
+        "market:SUNPHARMA.NS:2026-12-09:rel_strength_4w",
+        "market:SUNPHARMA.NS:2026-12-09:rel_strength_12w"
+      ],
+      "verbatim_excerpt": "SUNPHARMA.NS 50-day vs 200-day moving average trend is bearish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "Defensive beta profile offsetting broader macroeconomic monetary tightening",
+      "fact_ids": [
+        "market:SUNPHARMA.NS:2026-12-09:beta",
+        "rbi_mpc_2026_12_04:p4"
+      ],
+      "verbatim_excerpt": "SUNPHARMA.NS beta vs ^NSEI is 0.51.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "Sun Pharmaceutical Industries Ltd. reported solid financial performance with EBITDA at Rs. 47,439 million, up 4.8%, and net profit showing a growth of 11.0% to Rs. 312,836 million alongside strong Global Innovative Medicines sales standing at US$ 707 million, up 9.8%.",
+      "fact_ids": [
+        "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_3",
+        "inbox_sunpharma_ns__results_press_release__2026_10_30:p1_5"
+      ],
+      "verbatim_excerpt": "• EBITDA at Rs. 47,439 million, up 4.8%. EBITDA margin at 29.3%. • Profit before exceptional items and tax was Rs 44,282 million, up 6.3%. • Net profit was Rs.",
+      "url": "inbox://SUNPHARMA.NS__results_press_release__2026-10-30.pdf"
+    },
+    {
+      "claim": "SUNPHARMA.NS exhibits a low beta of 0.51 relative to ^NSEI, providing a defensive characteristic during a monetary tightening cycle where the RBI policy repo rate was increased to 6.00 per cent.",
+      "fact_ids": [
+        "market:SUNPHARMA.NS:2026-12-09:beta",
+        "rbi_mpc_2026_12_04:p4"
+      ],
+      "verbatim_excerpt": "SUNPHARMA.NS beta vs ^NSEI is 0.51.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "SUNPHARMA.NS exhibits a bearish trend with its 50-day moving average compared to the 200-day moving average, alongside a 4-week relative strength of -1.96% and a 12-week relative strength of -6.93% versus ^NSEI.",
+      "fact_ids": [
+        "market:SUNPHARMA.NS:2026-12-09:trend_50_200",
+        "market:SUNPHARMA.NS:2026-12-09:rel_strength_4w",
+        "market:SUNPHARMA.NS:2026-12-09:rel_strength_12w"
+      ],
+      "verbatim_excerpt": "SUNPHARMA.NS 50-day vs 200-day moving average trend is bearish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "SUNPHARMA.NS exhibits a bearish 50-day versus 200-day moving average trend, accompanied by a 4-week relative strength of -1.96% against the benchmark ^NSEI.",
+      "fact_ids": [
+        "market:SUNPHARMA.NS:2026-12-09:trend_50_200",
+        "market:SUNPHARMA.NS:2026-12-09:rel_strength_4w"
+      ],
+      "verbatim_excerpt": "SUNPHARMA.NS 50-day vs 200-day moving average trend is bearish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "Vendor valuation metrics such as trailing P/E and forward P/E are unofficial and originate from tier3 vendor data sources, necessitating caution regarding unverified figures.",
+      "fact_ids": [
+        "vendor_yfinance_sunpharma:trailingPE",
+        "vendor_yfinance_sunpharma:forwardPE"
+      ],
+      "verbatim_excerpt": "SUNPHARMA.NS Trailing P/E ratio: 42.077694 (Yahoo Finance via yfinance, unofficial).",
+      "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS"
+    }
+  ],
+  "diff": null,
+  "scenario_forecasts": [],
+  "evidence_gaps": [
+    "Vendor valuation/ratio metrics (tier3_vendor) are unofficial and require tier1 corroboration.",
+    "Market prices are unadjusted (dividends/splits not adjusted in price series).",
+    "No intraday tick data; analysis uses daily bars and delayed/cached snapshot only."
+  ],
+  "degraded_mode": {
+    "active": false,
+    "message": null,
+    "reasons": []
+  },
+  "linter_actions": [],
+  "llm_summary": {
+    "calls_this_run": 5,
+    "cache_hits_this_run": 0,
+    "models_used": [
+      "gemini-3.5-flash-lite"
+    ],
+    "report_cache_hit": false
+  },
+  "timings": {
+    "market_data_ms": 2511.4,
+    "fact_sheet_ms": 63.43,
+    "debate_ms": 74941.77,
+    "judge_ms": 3197.86,
+    "forecast_ms": 1.22,
+    "total_ms": 80717.02
+  },
+  "from_cache": false,
+  "risk_and_portfolio": null,
+  "plain_language_summary": null
+}

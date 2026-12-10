@@ -1,0 +1,14 @@
+{
+  "verdict": "supports",
+  "supporting_quote": "As per National Statistics Office (NSO) estimates, real GDP growth in Q1:2026-27 at 7.8 per cent was higher than expected.",
+  "passage_ref": "rbi_mpc_2026_10_07:p2",
+  "sentence_ids": [
+    "S3"
+  ],
+  "reason": "The passage confirms that real GDP growth in Q1:2026-27 was 7.8 per cent, which was higher than expected.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.5-flash-lite",
+  "llm_unavailable": false
+}

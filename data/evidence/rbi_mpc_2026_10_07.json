@@ -1,0 +1,76 @@
+{
+  "doc": {
+    "doc_id": "rbi_mpc_2026_10_07",
+    "title": "RBI Monetary Policy Statement, October 5-7, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742",
+    "publisher": "Reserve Bank of India (rbi.org.in)",
+    "tier": "tier1_official",
+    "retrieved_at": "2026-12-10T04:41:29.646406+00:00",
+    "published_at": "2026-10-07",
+    "ticker": null,
+    "filename": null,
+    "source_type": "official_document_excerpt"
+  },
+  "passages": [
+    {
+      "doc_id": "rbi_mpc_2026_10_07",
+      "passage_id": "p1",
+      "text": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted unanimously to increase the policy repo rate under the liquidity adjustment facility (LAF) by 25 bps to 5.50 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.25 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 5.75 per cent. The MPC also decided to change the stance to calibrated tightening.",
+      "char_span": [
+        0,
+        475
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_10_07",
+      "passage_id": "p2",
+      "text": "4. Notwithstanding these persisting global headwinds, the Indian economy has remained resilient. As per National Statistics Office (NSO) estimates, real GDP growth in Q1:2026-27 at 7.8 per cent was higher than expected. Strong private consumption and fixed investment, rebound in merchandise exports and sustained buoyancy in services exports supported growth. On the supply side, the manufacturing sector grew at a robust pace. Services sector activity strengthened further, owing to buoyant domestic and external demand.",
+      "char_span": [
+        476,
+        998
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_10_07",
+      "passage_id": "p3",
+      "text": "7. Taking all these factors into consideration, real GDP growth for 2026-27 is projected at 7.1 per cent, with Q2 at 7.2 per cent; Q3 at 6.9 per cent and Q4 at 6.8 per cent. Real GDP growth for Q1:2027-28 is projected at 7.1 per cent. The risks are evenly balanced ( Chart 1 ).",
+      "char_span": [
+        999,
+        1276
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_10_07",
+      "passage_id": "p4",
+      "text": "8. CPI inflation increased to 4.8 per cent in August 2026 from 4.5 per cent in July. While the increase has been predominantly on account of higher inflation in food and fuel groups, core inflation has also picked up indicating some signs of widening price pressures. Food price increases have become more broad based along with notable spikes in certain items such as sugar and onion. The uptick in fuel inflation in August largely reflected unfavourable base effects. Core inflation increased to 4.2 per cent and core inflation, excluding precious metals, increased to 2.9 per cent in August. The weighted share of items in headline CPI recording inflation above 4 per cent increased steadily to about 37 per cent in August.",
+      "char_span": [
+        1277,
+        2003
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_10_07",
+      "passage_id": "p5",
+      "text": "9. The near-term outlook on inflation points towards continued pressures from supply side on account of the deficient monsoon, ongoing El Niño conditions and high energy and other commodity prices, the pass through of which is still continuing. Considering all factors, CPI inflation is projected to be 5.2 per cent for 2026-27 with Q2 at 4.9 per cent; Q3 at 6.0 per cent; and Q4 at 5.7 per cent ( Chart 2 ). Inflation for Q1:2027-28 is projected at 5.6 per cent with risks being evenly balanced. Core inflation is projected at 4.4 per cent for 2026-27.",
+      "char_span": [
+        2004,
+        2557
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_10_07",
+      "passage_id": "p6",
+      "text": "11. In the light of available data, it is clear that inflation and its outlook are not benign as they were last year with headline CPI inflation expected to average almost 5.8 per cent in the next three quarters and core inflation projected at 4.4 per cent this year. In this milieu, recalibrating the policy rate is imperative.",
+      "char_span": [
+        2558,
+        2886
+      ],
+      "page": null
+    }
+  ]
+}

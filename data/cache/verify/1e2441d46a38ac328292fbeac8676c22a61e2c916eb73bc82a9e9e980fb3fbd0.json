@@ -1,0 +1,11 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "reason": "The provided passages do not contain any information regarding the CEO of HDFC Bank or any arrest related to a fraud probe.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.6-flash",
+  "llm_unavailable": false
+}

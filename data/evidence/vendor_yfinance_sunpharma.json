@@ -1,0 +1,126 @@
+{
+  "doc": {
+    "doc_id": "vendor_yfinance_sunpharma",
+    "title": "Vendor Fundamentals — SUNPHARMA.NS",
+    "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS",
+    "publisher": "Yahoo Finance via yfinance (unofficial)",
+    "tier": "tier3_vendor",
+    "retrieved_at": "2026-12-10T04:41:34.468285+00:00",
+    "published_at": "2026-12-10",
+    "ticker": "SUNPHARMA.NS",
+    "filename": null,
+    "source_type": "vendor_fundamental_data"
+  },
+  "passages": [
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "revenueGrowth",
+      "text": "SUNPHARMA.NS Revenue growth (YoY): 0.119 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        0,
+        82
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "profitMargins",
+      "text": "SUNPHARMA.NS Profit margin: 0.17793 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        83,
+        160
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "operatingMargins",
+      "text": "SUNPHARMA.NS Operating margin: 0.23261999 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        161,
+        244
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "returnOnEquity",
+      "text": "SUNPHARMA.NS Return on equity (ROE): 0.13104 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        245,
+        331
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "debtToEquity",
+      "text": "SUNPHARMA.NS Debt-to-equity ratio: 3.619 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        332,
+        414
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "trailingPE",
+      "text": "SUNPHARMA.NS Trailing P/E ratio: 42.077694 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        415,
+        499
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "forwardPE",
+      "text": "SUNPHARMA.NS Forward P/E ratio: 30.864647 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        500,
+        583
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "marketCap",
+      "text": "SUNPHARMA.NS Market capitalization: 4625917804544 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        584,
+        675
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "dividendYield",
+      "text": "SUNPHARMA.NS Dividend yield: 0.84 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        676,
+        751
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "fiftyTwoWeekRange",
+      "text": "SUNPHARMA.NS 52-week range: 1583.7 - 2046.9 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        752,
+        837
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_sunpharma",
+      "passage_id": "latestQuarterNetIncome",
+      "text": "SUNPHARMA.NS Net Income (quarter 2026-09-30): 19,885,300,000 (Yahoo Finance via yfinance).",
+      "char_span": [
+        838,
+        928
+      ],
+      "page": null
+    }
+  ]
+}

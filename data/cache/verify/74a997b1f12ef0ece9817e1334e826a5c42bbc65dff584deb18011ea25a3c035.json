@@ -1,0 +1,14 @@
+{
+  "verdict": "supports",
+  "supporting_quote": "RELIANCE.NS Trailing P/E ratio: 22.030264 (Yahoo Finance via yfinance, unofficial).",
+  "passage_ref": "vendor_yfinance_reliance:trailingPE",
+  "sentence_ids": [
+    "S1"
+  ],
+  "reason": "The evidence explicitly states that RELIANCE.NS has a trailing P/E ratio reported by Yahoo Finance.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.5-flash-lite",
+  "llm_unavailable": false
+}

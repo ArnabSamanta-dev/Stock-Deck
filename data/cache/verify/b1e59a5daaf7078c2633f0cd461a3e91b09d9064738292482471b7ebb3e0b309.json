@@ -1,0 +1,11 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "reason": "No filing supports the arrest rumour.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "mock-gemini-fast",
+  "llm_unavailable": false
+}

@@ -1,0 +1,96 @@
+{
+  "doc": {
+    "doc_id": "rbi_mpc_2026_12_04",
+    "title": "RBI Monetary Policy Statement, December 2-4, 2026",
+    "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116",
+    "publisher": "Reserve Bank of India (rbi.org.in)",
+    "tier": "tier1_official",
+    "retrieved_at": "2026-12-10T04:41:29.646406+00:00",
+    "published_at": "2026-12-04",
+    "ticker": null,
+    "filename": null,
+    "source_type": "official_document_excerpt"
+  },
+  "passages": [
+    {
+      "doc_id": "rbi_mpc_2026_12_04",
+      "passage_id": "p1",
+      "text": "About Us ▼ About Us Organisation & Functions ▶ Organisation Structure Departments Offices Training Establishment ▶ College of Agricultural Banking Reserve Bank Staff College College of Supervisors RBI's Functions and Working Governors Deputy Governors Executive Directors Media Kit Communication Policy of RBI Sources of Information ▶ Annual Publications Half-yearly Publications Quarterly Publications Monthly Publications Weekly Publications Occasional Publications SDDS NSDP Data Releases Publications available on Subscription General Information RBI History Museum ▶ The RBI Museum RBI Monetary Museum",
+      "char_span": [
+        0,
+        606
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_12_04",
+      "passage_id": "p2",
+      "text": "Organisation & Functions ▶ Organisation Structure Departments Offices Training Establishment ▶ College of Agricultural Banking Reserve Bank Staff College College of Supervisors RBI's Functions and Working Governors Deputy Governors Executive Directors",
+      "char_span": [
+        607,
+        858
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_12_04",
+      "passage_id": "p3",
+      "text": "Training Establishment ▶ College of Agricultural Banking Reserve Bank Staff College College of Supervisors",
+      "char_span": [
+        859,
+        965
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_12_04",
+      "passage_id": "p4",
+      "text": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "char_span": [
+        966,
+        1429
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_12_04",
+      "passage_id": "p5",
+      "text": "6. Headline CPI inflation increased from 5.5 per cent in September to 6.1 per cent in October, exceeding the upper tolerance level for the first time in two years. The pickup was primarily driven by higher food inflation, but core inflation also registered an increase. Food prices recorded a broad-based increase for items such as cereals and pulses as prevailing El Niño conditions continued to impact farm productivity. Fuel inflation, however, stayed range-bound as retail prices remain unchanged. Core inflation firmed up to 4.5 per cent in October from 4.3 per cent in September. Excluding precious metals, core inflation increased to 3.8 per cent in October from 3.2 per cent in September. Overall, price pressures have become increasingly evident across a wider range of items. More than half and about one third of the CPI basket recorded inflation above 4 per cent and 6 per cent, respectively.",
+      "char_span": [
+        1430,
+        2334
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_12_04",
+      "passage_id": "p6",
+      "text": "7. CPI inflation for 2026-27 is projected to be 5.3 per cent with Q3 at 6.3 per cent; and Q4 at 6.1 per cent. Inflation for Q1:2027-28 and Q2:2027-28 is projected at 5.8 per cent and 5.3 per cent, respectively, with risks being evenly balanced ( Chart 2 ). Core inflation is projected at 4.3 per cent for 2026-27.",
+      "char_span": [
+        2335,
+        2648
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_12_04",
+      "passage_id": "p7",
+      "text": "10. This altered growth-inflation dynamics requires the MPC to act decisively to rein in inflation and anchor inflation expectations. Accordingly, the MPC voted to increase the policy repo rate by 50 basis points to 6.00 per cent.",
+      "char_span": [
+        2649,
+        2879
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpc_2026_12_04",
+      "passage_id": "p8",
+      "text": "11. The MPC also decided to continue with the stance of calibrated tightening. The quantum and duration of the tightening cycle is unknown at this juncture and will depend on incoming data.",
+      "char_span": [
+        2880,
+        3069
+      ],
+      "page": null
+    }
+  ]
+}

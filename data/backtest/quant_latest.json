@@ -1,0 +1,37 @@
+{
+  "generated_at": "2026-12-10T04:57:14.458424+00:00",
+  "horizon_weeks": 4,
+  "step_days": 5,
+  "n": 132,
+  "hit_rate": 0.4545,
+  "quant_brier": 0.2598,
+  "baseline_brier": 0.25,
+  "brier_delta": 0.0098,
+  "windows_overlap_note": "Overlapping 20-trading-day windows stepped every 5 trading days over ~1 year of daily bars.",
+  "per_ticker": {
+    "RELIANCE.NS": {
+      "n": 33,
+      "hit_rate": 0.5152,
+      "quant_brier": 0.251,
+      "baseline_brier": 0.25
+    },
+    "HDFCBANK.NS": {
+      "n": 33,
+      "hit_rate": 0.4545,
+      "quant_brier": 0.256,
+      "baseline_brier": 0.25
+    },
+    "TCS.NS": {
+      "n": 33,
+      "hit_rate": 0.4545,
+      "quant_brier": 0.2597,
+      "baseline_brier": 0.25
+    },
+    "SUNPHARMA.NS": {
+      "n": 33,
+      "hit_rate": 0.3939,
+      "quant_brier": 0.2725,
+      "baseline_brier": 0.25
+    }
+  }
+}

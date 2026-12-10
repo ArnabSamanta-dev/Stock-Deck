@@ -1,0 +1,116 @@
+{
+  "doc": {
+    "doc_id": "vendor_yfinance_hdfcbank",
+    "title": "Vendor Fundamentals — HDFCBANK.NS",
+    "url": "https://finance.yahoo.com/quote/HDFCBANK.NS",
+    "publisher": "Yahoo Finance via yfinance (unofficial)",
+    "tier": "tier3_vendor",
+    "retrieved_at": "2026-12-10T04:41:34.468285+00:00",
+    "published_at": "2026-12-10",
+    "ticker": "HDFCBANK.NS",
+    "filename": null,
+    "source_type": "vendor_fundamental_data"
+  },
+  "passages": [
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "revenueGrowth",
+      "text": "HDFCBANK.NS Revenue growth (YoY): 0.808 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        0,
+        81
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "profitMargins",
+      "text": "HDFCBANK.NS Profit margin: 0.26532 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        82,
+        158
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "operatingMargins",
+      "text": "HDFCBANK.NS Operating margin: 0.36597002 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        159,
+        241
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "returnOnEquity",
+      "text": "HDFCBANK.NS Return on equity (ROE): 0.11005 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        242,
+        327
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "trailingPE",
+      "text": "HDFCBANK.NS Trailing P/E ratio: 18.943447 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        328,
+        411
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "forwardPE",
+      "text": "HDFCBANK.NS Forward P/E ratio: 14.089545 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        412,
+        494
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "marketCap",
+      "text": "HDFCBANK.NS Market capitalization: 13338840924160 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        495,
+        586
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "dividendYield",
+      "text": "HDFCBANK.NS Dividend yield: 1.5 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        587,
+        660
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "fiftyTwoWeekRange",
+      "text": "HDFCBANK.NS 52-week range: 669.2 - 1006.4 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        661,
+        744
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_hdfcbank",
+      "passage_id": "latestQuarterNetIncome",
+      "text": "HDFCBANK.NS Net Income (quarter 2025-06-30): 162,579,100,000 (Yahoo Finance via yfinance).",
+      "char_span": [
+        745,
+        835
+      ],
+      "page": null
+    }
+  ]
+}

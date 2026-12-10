@@ -1,0 +1,11 @@
+{
+  "verdict": "supports",
+  "supporting_quote": "HDFC Bank reported 12% deposit growth in Q2.",
+  "passage_ref": "wire_a:p1",
+  "reason": "Single wire report.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "mock-gemini-fast",
+  "llm_unavailable": false
+}

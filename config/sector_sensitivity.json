@@ -1,0 +1,22 @@
+{
+  "_note": "Analyst assumption for demonstration, not estimated from data.",
+  "policy_rate_bps_unit": 50,
+  "sectors": {
+    "Banking": {
+      "delta_per_50bps_hike": -0.03,
+      "rationale": "Higher policy rates can raise deposit funding costs and slow credit demand or mark-to-market treasury gains in the near term."
+    },
+    "Energy": {
+      "delta_per_50bps_hike": -0.01,
+      "rationale": "Slightly higher financing and discount-rate pressure on capital-intensive refining, telecom, and retail capex."
+    },
+    "IT": {
+      "delta_per_50bps_hike": 0.01,
+      "rationale": "Large-cap IT exporters carry net cash balance sheets and earn higher treasury yields when domestic rates rise."
+    },
+    "Pharma": {
+      "delta_per_50bps_hike": 0.01,
+      "rationale": "Defensive healthcare demand is relatively insulated from domestic rate hikes and net-cash balances benefit modestly."
+    }
+  }
+}

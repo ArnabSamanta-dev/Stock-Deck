@@ -1,0 +1,26 @@
+{
+  "doc": {
+    "doc_id": "market:HDFCBANK.NS:2026-12-09",
+    "title": "NSE Market Summary — HDFCBANK.NS (2026-12-09)",
+    "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp",
+    "publisher": "NSE",
+    "tier": "tier1_official",
+    "retrieved_at": "2026-12-10T04:41:29.646406+00:00",
+    "published_at": "2026-12-09",
+    "ticker": null,
+    "filename": null,
+    "source_type": "market_data"
+  },
+  "passages": [
+    {
+      "doc_id": "market:HDFCBANK.NS:2026-12-09",
+      "passage_id": "summary",
+      "text": "NSE market data for HDFCBANK.NS as of 2026-12-09: close=866.50, 1w_return=0.973%, 4w_return=8.5636%, 12w_return=26.1097%, rel_strength_4w=4.8954%, annualized_vol=22.2631%, beta=1.2776.",
+      "char_span": [
+        0,
+        184
+      ],
+      "page": null
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "doc": {
+    "doc_id": "market:TCS.NS:2026-12-09",
+    "title": "NSE Market Summary — TCS.NS (2026-12-09)",
+    "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp",
+    "publisher": "NSE",
+    "tier": "tier1_official",
+    "retrieved_at": "2026-12-10T04:41:29.646406+00:00",
+    "published_at": "2026-12-09",
+    "ticker": null,
+    "filename": null,
+    "source_type": "market_data"
+  },
+  "passages": [
+    {
+      "doc_id": "market:TCS.NS:2026-12-09",
+      "passage_id": "summary",
+      "text": "NSE market data for TCS.NS as of 2026-12-09: close=2693.00, 1w_return=6.7676%, 4w_return=8.7905%, 12w_return=21.9656%, rel_strength_4w=5.1223%, annualized_vol=29.3401%, beta=0.7672.",
+      "char_span": [
+        0,
+        181
+      ],
+      "page": null
+    }
+  ]
+}

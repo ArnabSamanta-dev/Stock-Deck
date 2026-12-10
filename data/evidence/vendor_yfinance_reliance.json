@@ -1,0 +1,126 @@
+{
+  "doc": {
+    "doc_id": "vendor_yfinance_reliance",
+    "title": "Vendor Fundamentals — RELIANCE.NS",
+    "url": "https://finance.yahoo.com/quote/RELIANCE.NS",
+    "publisher": "Yahoo Finance via yfinance (unofficial)",
+    "tier": "tier3_vendor",
+    "retrieved_at": "2026-12-10T04:41:34.468285+00:00",
+    "published_at": "2026-12-10",
+    "ticker": "RELIANCE.NS",
+    "filename": null,
+    "source_type": "vendor_fundamental_data"
+  },
+  "passages": [
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "revenueGrowth",
+      "text": "RELIANCE.NS Revenue growth (YoY): 0.298 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        0,
+        81
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "profitMargins",
+      "text": "RELIANCE.NS Profit margin: 0.06848 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        82,
+        158
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "operatingMargins",
+      "text": "RELIANCE.NS Operating margin: 0.1122 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        159,
+        237
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "returnOnEquity",
+      "text": "RELIANCE.NS Return on equity (ROE): 0.08759 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        238,
+        323
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "debtToEquity",
+      "text": "RELIANCE.NS Debt-to-equity ratio: 44.325 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        324,
+        406
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "trailingPE",
+      "text": "RELIANCE.NS Trailing P/E ratio: 21.825449 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        407,
+        490
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "forwardPE",
+      "text": "RELIANCE.NS Forward P/E ratio: 17.874712 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        491,
+        573
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "marketCap",
+      "text": "RELIANCE.NS Market capitalization: 17732951080960 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        574,
+        665
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "dividendYield",
+      "text": "RELIANCE.NS Dividend yield: 0.45 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        666,
+        740
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "fiftyTwoWeekRange",
+      "text": "RELIANCE.NS 52-week range: 1152.2 - 1611.8 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        741,
+        825
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_reliance",
+      "passage_id": "latestQuarterNetIncome",
+      "text": "RELIANCE.NS Net Income (quarter 2026-09-30): 255,480,000,000 (Yahoo Finance via yfinance).",
+      "char_span": [
+        826,
+        916
+      ],
+      "page": null
+    }
+  ]
+}

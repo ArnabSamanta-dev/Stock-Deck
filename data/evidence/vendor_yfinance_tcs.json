@@ -1,0 +1,126 @@
+{
+  "doc": {
+    "doc_id": "vendor_yfinance_tcs",
+    "title": "Vendor Fundamentals — TCS.NS",
+    "url": "https://finance.yahoo.com/quote/TCS.NS",
+    "publisher": "Yahoo Finance via yfinance (unofficial)",
+    "tier": "tier3_vendor",
+    "retrieved_at": "2026-12-10T04:41:34.468285+00:00",
+    "published_at": "2026-12-10",
+    "ticker": "TCS.NS",
+    "filename": null,
+    "source_type": "vendor_fundamental_data"
+  },
+  "passages": [
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "revenueGrowth",
+      "text": "TCS.NS Revenue growth (YoY): 0.112 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        0,
+        76
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "profitMargins",
+      "text": "TCS.NS Profit margin: 0.1822 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        77,
+        147
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "operatingMargins",
+      "text": "TCS.NS Operating margin: 0.24588 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        148,
+        222
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "returnOnEquity",
+      "text": "TCS.NS Return on equity (ROE): 0.45573002 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        223,
+        306
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "debtToEquity",
+      "text": "TCS.NS Debt-to-equity ratio: 9.83 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        307,
+        382
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "trailingPE",
+      "text": "TCS.NS Trailing P/E ratio: 18.570538 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        383,
+        461
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "forwardPE",
+      "text": "TCS.NS Forward P/E ratio: 16.672995 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        462,
+        539
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "marketCap",
+      "text": "TCS.NS Market capitalization: 9687428759552 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        540,
+        625
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "dividendYield",
+      "text": "TCS.NS Dividend yield: 1.8 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        626,
+        694
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "fiftyTwoWeekRange",
+      "text": "TCS.NS 52-week range: 1976.8 - 3350.0 (Yahoo Finance via yfinance, unofficial).",
+      "char_span": [
+        695,
+        774
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "vendor_yfinance_tcs",
+      "passage_id": "latestQuarterNetIncome",
+      "text": "TCS.NS Net Income (quarter 2026-09-30): 138,840,000,000 (Yahoo Finance via yfinance).",
+      "char_span": [
+        775,
+        860
+      ],
+      "page": null
+    }
+  ]
+}

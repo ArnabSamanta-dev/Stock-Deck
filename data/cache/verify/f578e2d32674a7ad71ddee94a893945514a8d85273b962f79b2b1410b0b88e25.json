@@ -1,0 +1,11 @@
+{
+  "verdict": "supports",
+  "supporting_quote": "RBI hiked repo rate by 25 bps to 5.50%.",
+  "passage_ref": "rbi_old:p1",
+  "reason": "Matches Oct 2026 statement.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "mock-gemini-fast",
+  "llm_unavailable": false
+}

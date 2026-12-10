@@ -1,0 +1,14 @@
+{
+  "verdict": "contradicts",
+  "supporting_quote": "NSE Corporate Action for TCS (TCS.NS): DIVIDEND on ex-date 2026-01-16, purpose: Interim Dividend Rs 11 Per Share/ Special Dividend Rs 46 Per Share (adjustmentFactor=1.0).",
+  "passage_ref": "nse_ca_tcs_2026:p1",
+  "sentence_ids": [
+    "S1"
+  ],
+  "reason": "The evidence states that TCS declared a Special Dividend of Rs 46 Per Share on ex-date 2026-01-16, directly contradicting the claim.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.5-flash-lite",
+  "llm_unavailable": false
+}

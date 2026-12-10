@@ -1,0 +1,76 @@
+{
+  "doc": {
+    "doc_id": "rbi_mpr_2026_10",
+    "title": "RBI Monetary Policy Report — October 2026",
+    "url": "https://www.rbi.org.in/Scripts/PublicationsView.aspx?id=23426",
+    "publisher": "Reserve Bank of India (rbi.org.in)",
+    "tier": "tier1_official",
+    "retrieved_at": "2026-12-10T04:41:29.646406+00:00",
+    "published_at": "2026-10-07",
+    "ticker": null,
+    "filename": null,
+    "source_type": "official_document_excerpt"
+  },
+  "passages": [
+    {
+      "doc_id": "rbi_mpr_2026_10",
+      "passage_id": "p1",
+      "text": "Amidst heightened trade uncertainties, India’s economic outlook remains resilient, aided by improved consumption, investment demand and strong macroeconomic fundamentals. GST 2.0 reforms are expected to further boost domestic demand. Inflation is expected to gradually pick up from Q4:2025-26 on unfavourable base effect, despite the moderating impact of GST rationalisation. Against the backdrop of volatile global financial markets, elevated tariff-related risks, and continued geopolitical strife, monetary policy remains focussed on maintaining price stability and sustained economic growth.",
+      "char_span": [
+        0,
+        595
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpr_2026_10",
+      "passage_id": "p2",
+      "text": "Since the release of the Monetary Policy Report (MPR) in April 2025, global economic growth has remained steady, but still below its historical average. 1 Trade tensions, aggravated by tariff measures, along with geopolitical tensions continued to weigh on the global outlook. Headline inflation has moderated in several economies. However, it still remains above target in most jurisdictions, even as core inflation pressures eased. As a result, monetary policy pathways continue to diverge across countries. Several central banks moved cautiously into an easing cycle, although lingering inflation pressures necessitated a guarded approach. In contrast, some central banks have adopted a more accommodative stance to counter their slowing growth and rising unemployment.",
+      "char_span": [
+        596,
+        1368
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpr_2026_10",
+      "passage_id": "p3",
+      "text": "Financial market volatility persisted, with global equities retreating in April 2025 amidst tariff-related uncertainties. Since then, markets have rebounded and reached new highs. Sovereign bond yields in major advanced economies (AEs) have hardened since April 2025, reflecting investor concerns over fiscal risks. At the same time, gold prices continued their upward trajectory as demand strengthened for safe-haven assets, underscoring persistent uncertainty. The United States (US) Dollar Index fell about 11 per cent from January 2025 till end of June, witnessing its steepest fall in over a decade. With modest rebound in the subsequent months, the index stabilised, though concerns over fiscal risks and expectation of rate cuts continued to exert pressure. In September 2025, US financial markets displayed risk on sentiment with equity markets rallying amidst US Federal Reserve (Fed) rate cut and strong performance by technology companies. Bond yields softened and the dollar weakened in the first half of September following the Fed’s rate cut; however, these trends reversed after the release of stronger-than-expected economic data.",
+      "char_span": [
+        1369,
+        2515
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpr_2026_10",
+      "passage_id": "p4",
+      "text": "Global commodity prices generally softened due to weakening demand and improved supply conditions, although volatility persisted across segments. Industrial metal prices fell sharply in April 2025 on account of demand concerns but firmed up in subsequent months. Agricultural prices eased overall, mainly led by cereals, even as vegetable oils increased on account of tighter supplies and stronger demand. Brent crude prices remained volatile, with a downward bias during this period, in response to shifting demand conditions and supply outlook.",
+      "char_span": [
+        2516,
+        3062
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpr_2026_10",
+      "passage_id": "p5",
+      "text": "Turning to the domestic economy, India’s credit rating was recently upgraded to BBB+ (Stable) by Rating and Investment Information, Inc. (R&I), Japan, and to BBB (Stable) by Standard and Poor's (S&P) Global Ratings, reflecting confidence in the country’s strong domestic demand, fiscal discipline, and external stability. Real gross domestic product (GDP) expanded by 7.8 per cent in Q1:2025-26, the fastest pace in seven quarters. Growth was driven by strong private and government consumption and buoyant gross fixed capital formation. On the supply side, real gross value added (GVA) rose by 7.6 per cent, driven by a 9 per cent expansion in services, and robust growth in manufacturing. Agriculture and allied activities also improved with a 3.7 per cent increase.",
+      "char_span": [
+        3063,
+        3831
+      ],
+      "page": null
+    },
+    {
+      "doc_id": "rbi_mpr_2026_10",
+      "passage_id": "p6",
+      "text": "Headline Consumer Price Index (CPI) inflation eased to 3.2 per cent in April 2025, from 4.7 per cent in H2:2024-25, aided by favourable base effects and falling food prices. It moderated further to 1.6 per cent in July 2025, the lowest reading in eight years, as food inflation turned negative in June and July 2025. Even in August, inflation remained benign at 2.1 per cent driven down by deflation in vegetables and pulses. Core inflation (i.e., CPI excluding food and fuel), however, largely remained steady around 4 per cent.",
+      "char_span": [
+        3832,
+        4361
+      ],
+      "page": null
+    }
+  ]
+}

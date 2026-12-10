@@ -1,0 +1,12 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "sentence_ids": [],
+  "reason": "The provided evidence passages discuss inflation, monetary policy, and GDP growth in India and globally, but do not contain any information regarding Sun Pharma or an acquisition of a European diagnostics chain.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.5-flash-lite",
+  "llm_unavailable": false
+}

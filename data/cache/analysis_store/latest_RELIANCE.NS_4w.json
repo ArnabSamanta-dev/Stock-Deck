@@ -1,0 +1,521 @@
+{
+  "run_id": "6c2a30c64838",
+  "ticker": "RELIANCE.NS",
+  "benchmark": "^NSEI",
+  "horizon_weeks": 4,
+  "guardrails": {
+    "paper_trading_only": true,
+    "educational_only": true,
+    "not_sebi_registered": true,
+    "no_guaranteed_returns": true,
+    "disclaimer": "Paper trading and educational research only. Not SEBI-registered investment advice. No guaranteed or assured returns; past performance is not indicative of future results."
+  },
+  "fact_sheet_summary": {
+    "sheet_hash": "3d97b18339c63fe0",
+    "total_facts": 30,
+    "coverage": {
+      "total_facts": 30,
+      "by_source_type": {
+        "market_data": 11,
+        "company_results_excerpt": 10,
+        "official_document_excerpt": 6,
+        "vendor_fundamental_data": 3
+      },
+      "has_tier1_company_results": true,
+      "has_vendor_only_fundamentals": false
+    },
+    "data_freshness": {
+      "market_source": "nse_mcp",
+      "history_source": "nse_mcp",
+      "fetched_at": "2026-12-10T05:00:26.878578+00:00",
+      "latest_bar_date": "2026-12-09",
+      "is_stale": false,
+      "freshness_note": "Live history from nse_mcp fetched at 2026-12-10T05:00:26.878578+00:00; NSE bhavcopy prices are unadjusted; NSE cm market-data quote is delayed ~1-3 minutes."
+    }
+  },
+  "feed_audit": null,
+  "debate": [
+    {
+      "agent": "BullAgent",
+      "stance": "bullish",
+      "arguments": [
+        {
+          "text": "Reliance Industries demonstrated robust 16.6% Y-o-Y growth in consolidated quarterly EBITDA to reach ₹ 21,879 crore in 2Q FY27, supported by a 250 bps expansion in EBITDA margin to 54.1%.",
+          "fact_ids": [
+            "inbox_reliance_ns__results_press_release__2026_10_30:p5_3"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Jio Platforms Limited (JPL) achieved strong financial momentum with quarterly revenue up 11.3% Y-o-Y and EBITDA higher by 16.6% Y-o-Y, driven by the expansion of its 5G mobility and fixed broadband subscriber base.",
+          "fact_ids": [
+            "inbox_reliance_ns__results_press_release__2026_10_30:p5_1"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Reliance Retail Ventures Limited (RRVL) recorded a quarterly gross revenue of ₹ 91,716 crore, marking a 6.4% Y-o-Y increase along with a quarterly EBITDA of ₹ 6,228 crore.",
+          "fact_ids": [
+            "inbox_reliance_ns__results_press_release__2026_10_30:p9_1"
+          ],
+          "confidence": "medium"
+        }
+      ],
+      "key_risks": [
+        "RELIANCE.NS 50-day vs 200-day moving average trend is bearish.",
+        "RELIANCE.NS annualized volatility stands at 22.87% with a max drawdown of -27.27% over the window.",
+        "Oil and Gas segment revenue and EBITDA faced pressures with lower production and gas price realization from KG D6."
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    },
+    {
+      "agent": "BearAgent",
+      "stance": "bearish",
+      "arguments": [
+        {
+          "text": "RELIANCE.NS exhibits a bearish trend with its 50-day moving average versus its 200-day moving average, alongside a 4-week relative strength of -3.63% against the benchmark ^NSEI.",
+          "fact_ids": [
+            "market:RELIANCE.NS:2026-12-09:trend_50_200",
+            "market:RELIANCE.NS:2026-12-09:rel_strength_4w"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The Reserve Bank of India's Monetary Policy Committee voted to increase the policy repo rate by 50 bps to 6.00 per cent, and finance costs for Reliance Retail Ventures Limited rose by 53.9% Y-o-Y due to increased borrowing and higher interest rates.",
+          "fact_ids": [
+            "rbi_mpc_2026_12_04:p4",
+            "inbox_reliance_ns__results_press_release__2026_10_30:p10_2"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Reliance Retail Ventures Limited experienced margin moderation of 120 bps due to a planned investment phase in Digital Commerce and input-cost inflation absorbed for customers, while Oil and Gas segment revenue was impacted by lower production and gas price realization from KG D6.",
+          "fact_ids": [
+            "inbox_reliance_ns__results_press_release__2026_10_30:p10_2",
+            "inbox_reliance_ns__results_press_release__2026_10_30:p18_2"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "Heightened rate sensitivity following the RBI repo rate increase to 6.00% elevating borrowing costs.",
+        "Execution and margin pressures in retail due to planned investment phases in Digital Commerce.",
+        "Persistent underperformance relative to the broader benchmark ^NSEI."
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    },
+    {
+      "agent": "ForensicSkepticAgent",
+      "stance": "skeptic",
+      "arguments": [
+        {
+          "text": "RELIANCE.NS displays a bearish 50-day vs 200-day moving average trend and lagged behind the benchmark with a 4-week relative strength of -3.63% and 12-week relative strength of -7.22%.",
+          "fact_ids": [
+            "market:RELIANCE.NS:2026-12-09:trend_50_200",
+            "market:RELIANCE.NS:2026-12-09:rel_strength_4w",
+            "market:RELIANCE.NS:2026-12-09:rel_strength_12w"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The Reserve Bank of India raised the policy repo rate by 50 bps to 6.00 per cent, which increases borrowing costs and potential headwinds for corporate finance costs.",
+          "fact_ids": [
+            "rbi_mpc_2026_12_04:p4",
+            "rbi_mpc_2026_12_04:p7"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "Reliance Retail Ventures Limited experienced EBITDA margin moderation of 120 bps due to planned investment phase in Digital Commerce and input-cost inflation absorbed for customers.",
+          "fact_ids": [
+            "inbox_reliance_ns__results_press_release__2026_10_30:p10_2"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "Macroeconomic tightening by the RBI via consecutive rate hikes up to 6.00 per cent may heighten finance costs and compress margins.",
+        "Persistent underperformance against the Nifty 50 benchmark with negative relative strength over multiple horizons.",
+        "Input-cost inflation and planned investments in retail and digital commerce creating near-term margin pressures."
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    }
+  ],
+  "verdict": {
+    "direction": "underperform",
+    "direction_label": "Slight underperform tilt",
+    "judge_probability": 0.44,
+    "rationale": "While Reliance Industries demonstrates robust consolidated EBITDA growth and solid momentum in Jio Platforms, multiple headwinds justify a cautious stance over the 4-week horizon. These include a bearish 50-day vs 200-day moving average trend, negative relative strength versus the Nifty 50 benchmark, and macroeconomic tightening by the Reserve Bank of India with the repo rate increased to 6.00%, leading to elevated finance costs for retail operations.",
+    "rationale_fact_ids": [
+      "market:RELIANCE.NS:2026-12-09:trend_50_200",
+      "market:RELIANCE.NS:2026-12-09:rel_strength_4w",
+      "market:RELIANCE.NS:2026-12-09:rel_strength_12w",
+      "rbi_mpc_2026_12_04:p4",
+      "inbox_reliance_ns__results_press_release__2026_10_30:p5_3"
+    ],
+    "key_drivers": [
+      {
+        "driver": "Bearish technical trend and underperformance against Nifty 50 benchmark",
+        "fact_ids": [
+          "market:RELIANCE.NS:2026-12-09:trend_50_200",
+          "market:RELIANCE.NS:2026-12-09:rel_strength_4w",
+          "market:RELIANCE.NS:2026-12-09:rel_strength_12w"
+        ]
+      },
+      {
+        "driver": "Macroeconomic tightening and higher borrowing costs via RBI repo rate hike",
+        "fact_ids": [
+          "rbi_mpc_2026_12_04:p4",
+          "inbox_reliance_ns__results_press_release__2026_10_30:p10_2"
+        ]
+      },
+      {
+        "driver": "Strong consolidated EBITDA growth and Jio Platforms momentum offset by retail margin moderation",
+        "fact_ids": [
+          "inbox_reliance_ns__results_press_release__2026_10_30:p5_3",
+          "inbox_reliance_ns__results_press_release__2026_10_30:p5_1",
+          "inbox_reliance_ns__results_press_release__2026_10_30:p10_2"
+        ]
+      }
+    ],
+    "what_would_change_my_mind": [
+      "Reversal of the 50-day moving average above the 200-day moving average",
+      "Positive 4-week and 12-week relative strength turning positive against ^NSEI",
+      "Stabilization or reduction in interest rates or corporate borrowing costs"
+    ],
+    "uncertainty_flags": [
+      "Vendor valuation metrics rely on unofficial third-party data sources and require tier1 corroboration",
+      "Market price series are unadjusted for dividends and stock splits",
+      "Judge stated direction (neutral) differed from probability band (underperform); band value kept."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "llm_used": true
+  },
+  "forecast": {
+    "question": "Probability that RELIANCE.NS's price return over the next 4 weeks exceeds the Nifty 50 (^NSEI) price return over the same period",
+    "final_probability": 0.441,
+    "direction": "underperform",
+    "direction_label": "Slight underperform tilt",
+    "components": {
+      "judge_probability": 0.44,
+      "quant_probability": 0.4438,
+      "weights": {
+        "judge": 0.75,
+        "quant": 0.25
+      },
+      "evidence_shrink_factor": 1.0,
+      "final_probability": 0.441,
+      "clamp_range": [
+        0.35,
+        0.65
+      ],
+      "notes": [
+        "Quant component is a transparent heuristic (not a trained model), clamped to [0.40, 0.60].",
+        "4w RS (-3.63%) -> -0.0145",
+        "12w RS (-7.22%) -> -0.0216",
+        "MA trend (bearish) -> -0.0200",
+        "Blended 0.75*judge(0.4400) + 0.25*quant(0.4438) = 0.4410."
+      ]
+    },
+    "horizon_weeks": 4,
+    "issued_at": "2026-12-10T05:00:37.754879+00:00",
+    "benchmark_level_at_issue": 25963.35,
+    "ticker_price_at_issue": 1324.9,
+    "price_basis": "unadjusted price return, dividends ignored"
+  },
+  "claims": [
+    {
+      "claim": "Bearish technical trend and underperformance against Nifty 50 benchmark",
+      "fact_ids": [
+        "market:RELIANCE.NS:2026-12-09:trend_50_200",
+        "market:RELIANCE.NS:2026-12-09:rel_strength_4w",
+        "market:RELIANCE.NS:2026-12-09:rel_strength_12w"
+      ],
+      "verbatim_excerpt": "RELIANCE.NS 50-day vs 200-day moving average trend is bearish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "Macroeconomic tightening and higher borrowing costs via RBI repo rate hike",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4",
+        "inbox_reliance_ns__results_press_release__2026_10_30:p10_2"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "Strong consolidated EBITDA growth and Jio Platforms momentum offset by retail margin moderation",
+      "fact_ids": [
+        "inbox_reliance_ns__results_press_release__2026_10_30:p5_3",
+        "inbox_reliance_ns__results_press_release__2026_10_30:p5_1",
+        "inbox_reliance_ns__results_press_release__2026_10_30:p10_2"
+      ],
+      "verbatim_excerpt": "FINANCIAL RESULTS (₹ in crore) Sr. No. Particulars 2Q FY27 1Q FY27 2Q FY26 % chg. Y-o-Y 1H FY27 1H FY26 FY26 1 Gross Revenue 47,485 45,961 42,652 11.3 93,446 83,706 172,317 2 Revenue from Operations 40,475 39,173 36,332 11.4 79,648 71,364 146,885 3 EBITDA 21,879 20,865 18,757 16.6 42,744 36,892 76,255 4 EBITDA Margin (%)* 54.1 53.3 51.6 250 bps 53.7 51.7 51.9 5 Depreciation 7,611 7,458 6,675 14.0 15,069 13,154 27,249 6 Finance Costs 3,009 2,980 2,145 40.3 5,989 4,250 8,653 7 Tax Expenses 2,872 2,663 2,558 12.3 5,535 4,999 10,300 8 Profit After Tax 8,387 7,764 7,379 13.7 16,151 14,489 30,053 9 Share of Profit/(Loss) of Associates & JVs 0 0 (4) - 0 (4) (4) 10 Profit After Tax and Share of Profit/(Loss) of Associates & JVs 8,387 7,764 7,375 13.7 16,151 14,485 30,049 * EBITDA Margin is calculated on Revenue from Operations",
+      "url": "inbox://RELIANCE.NS__results_press_release__2026-10-30.pdf"
+    },
+    {
+      "claim": "Reliance Industries demonstrated robust 16.6% Y-o-Y growth in consolidated quarterly EBITDA to reach ₹ 21,879 crore in 2Q FY27, supported by a 250 bps expansion in EBITDA margin to 54.1%.",
+      "fact_ids": [
+        "inbox_reliance_ns__results_press_release__2026_10_30:p5_3"
+      ],
+      "verbatim_excerpt": "FINANCIAL RESULTS (₹ in crore) Sr. No. Particulars 2Q FY27 1Q FY27 2Q FY26 % chg. Y-o-Y 1H FY27 1H FY26 FY26 1 Gross Revenue 47,485 45,961 42,652 11.3 93,446 83,706 172,317 2 Revenue from Operations 40,475 39,173 36,332 11.4 79,648 71,364 146,885 3 EBITDA 21,879 20,865 18,757 16.6 42,744 36,892 76,255 4 EBITDA Margin (%)* 54.1 53.3 51.6 250 bps 53.7 51.7 51.9 5 Depreciation 7,611 7,458 6,675 14.0 15,069 13,154 27,249 6 Finance Costs 3,009 2,980 2,145 40.3 5,989 4,250 8,653 7 Tax Expenses 2,872 2,663 2,558 12.3 5,535 4,999 10,300 8 Profit After Tax 8,387 7,764 7,379 13.7 16,151 14,489 30,053 9 Share of Profit/(Loss) of Associates & JVs 0 0 (4) - 0 (4) (4) 10 Profit After Tax and Share of Profit/(Loss) of Associates & JVs 8,387 7,764 7,375 13.7 16,151 14,485 30,049 * EBITDA Margin is calculated on Revenue from Operations",
+      "url": "inbox://RELIANCE.NS__results_press_release__2026-10-30.pdf"
+    },
+    {
+      "claim": "Jio Platforms Limited (JPL) achieved strong financial momentum with quarterly revenue up 11.3% Y-o-Y and EBITDA higher by 16.6% Y-o-Y, driven by the expansion of its 5G mobility and fixed broadband subscriber base.",
+      "fact_ids": [
+        "inbox_reliance_ns__results_press_release__2026_10_30:p5_1"
+      ],
+      "verbatim_excerpt": "Media Release Registered Office: Corporate Communications: Telephone : (+91 22) 3555 5000 Maker Chambers IV Maker Chambers IV Telefax : (+91 22) 3555 5185 3rd Floor, 222, Nariman Point 9th Floor, Nariman Point Internet : www.ril.com; investor.relations@ril.com Mumbai 400 021, India Mumbai 400 021, India CIN : L17110MH1973PLC019786 Page 5 of 22 CONSOLIDATED JIO PLATFORMS LIMITED (“JPL”) Quarterly Revenue at ₹ 47,485 crore, up 11.3% Y-o-Y Quarterly EBITDA at ₹ 21,879 crore, up 16.6% Y-o-Y JPL delivered double-digit Revenue growth across Connectivity (11%) and Digital Services (16%) JPL EBITDA growth of ~17% Y-o-Y was led by revenue growth and operating leverage (margin improvement of 250 bps Y-o-Y) During the quarter JPL crossed twin milestones of 30 million Fixed Broadband and 300 million 5G mobility subscriber base Total subscriber base of over 542 million with trailing twelve months net",
+      "url": "inbox://RELIANCE.NS__results_press_release__2026-10-30.pdf"
+    },
+    {
+      "claim": "Reliance Retail Ventures Limited (RRVL) recorded a quarterly gross revenue of ₹ 91,716 crore, marking a 6.4% Y-o-Y increase along with a quarterly EBITDA of ₹ 6,228 crore.",
+      "fact_ids": [
+        "inbox_reliance_ns__results_press_release__2026_10_30:p9_1"
+      ],
+      "verbatim_excerpt": "Media Release Registered Office: Corporate Communications: Telephone : (+91 22) 3555 5000 Maker Chambers IV Maker Chambers IV Telefax : (+91 22) 3555 5185 3rd Floor, 222, Nariman Point 9th Floor, Nariman Point Internet : www.ril.com; investor.relations@ril.com Mumbai 400 021, India Mumbai 400 021, India CIN : L17110MH1973PLC019786 Page 9 of 22 CONSOLIDATED RELIANCE RETAIL VENTURES LIMITED (“RRVL”) Quarterly Revenue at ₹ 91,716 crore, up 6.4%* Y-o-Y Quarterly EBITDA at ₹ 6,228 crore**, EBITDA margin at 7.8% A. FINANCIAL RESULTS (₹ in crore) Sr.",
+      "url": "inbox://RELIANCE.NS__results_press_release__2026-10-30.pdf"
+    },
+    {
+      "claim": "RELIANCE.NS exhibits a bearish trend with its 50-day moving average versus its 200-day moving average, alongside a 4-week relative strength of -3.63% against the benchmark ^NSEI.",
+      "fact_ids": [
+        "market:RELIANCE.NS:2026-12-09:trend_50_200",
+        "market:RELIANCE.NS:2026-12-09:rel_strength_4w"
+      ],
+      "verbatim_excerpt": "RELIANCE.NS 50-day vs 200-day moving average trend is bearish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "The Reserve Bank of India's Monetary Policy Committee voted to increase the policy repo rate by 50 bps to 6.00 per cent, and finance costs for Reliance Retail Ventures Limited rose by 53.9% Y-o-Y due to increased borrowing and higher interest rates.",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4",
+        "inbox_reliance_ns__results_press_release__2026_10_30:p10_2"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "Reliance Retail Ventures Limited experienced margin moderation of 120 bps due to a planned investment phase in Digital Commerce and input-cost inflation absorbed for customers, while Oil and Gas segment revenue was impacted by lower production and gas price realization from KG D6.",
+      "fact_ids": [
+        "inbox_reliance_ns__results_press_release__2026_10_30:p10_2",
+        "inbox_reliance_ns__results_press_release__2026_10_30:p18_2"
+      ],
+      "verbatim_excerpt": " EBITDA before one-time impairment charge at ₹ 6,228 crore, down 8.6% Y-o-Y. EBITDA margin at 7.8%. Margin moderation of 120 bps due to planned investment phase in Digital Commerce, input- cost inflation absorbed for customers, and the festive shift to Q3.  Depreciation at ₹ 1,820 crore, up 18.1% Y-o-Y with growth in asset base.  Finance costs at ₹ 905 crore, up 53.9% Y-o-Y due to increased borrowing and higher interest rates.",
+      "url": "inbox://RELIANCE.NS__results_press_release__2026-10-30.pdf"
+    },
+    {
+      "claim": "RELIANCE.NS displays a bearish 50-day vs 200-day moving average trend and lagged behind the benchmark with a 4-week relative strength of -3.63% and 12-week relative strength of -7.22%.",
+      "fact_ids": [
+        "market:RELIANCE.NS:2026-12-09:trend_50_200",
+        "market:RELIANCE.NS:2026-12-09:rel_strength_4w",
+        "market:RELIANCE.NS:2026-12-09:rel_strength_12w"
+      ],
+      "verbatim_excerpt": "RELIANCE.NS 50-day vs 200-day moving average trend is bearish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "The Reserve Bank of India raised the policy repo rate by 50 bps to 6.00 per cent, which increases borrowing costs and potential headwinds for corporate finance costs.",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4",
+        "rbi_mpc_2026_12_04:p7"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "Reliance Retail Ventures Limited experienced EBITDA margin moderation of 120 bps due to planned investment phase in Digital Commerce and input-cost inflation absorbed for customers.",
+      "fact_ids": [
+        "inbox_reliance_ns__results_press_release__2026_10_30:p10_2"
+      ],
+      "verbatim_excerpt": " EBITDA before one-time impairment charge at ₹ 6,228 crore, down 8.6% Y-o-Y. EBITDA margin at 7.8%. Margin moderation of 120 bps due to planned investment phase in Digital Commerce, input- cost inflation absorbed for customers, and the festive shift to Q3.  Depreciation at ₹ 1,820 crore, up 18.1% Y-o-Y with growth in asset base.  Finance costs at ₹ 905 crore, up 53.9% Y-o-Y due to increased borrowing and higher interest rates.",
+      "url": "inbox://RELIANCE.NS__results_press_release__2026-10-30.pdf"
+    }
+  ],
+  "diff": {
+    "previous_probability": 0.4419,
+    "new_probability": 0.441,
+    "delta": -0.0009,
+    "direction_changed": false,
+    "claims_added": [],
+    "claims_removed": [],
+    "explanation": "Probability moved from 0.4419 to 0.4410 (delta -0.0009).",
+    "reason_codes": [],
+    "item_reason_codes": {}
+  },
+  "scenario_forecasts": [],
+  "evidence_gaps": [
+    "Vendor valuation/ratio metrics (tier3_vendor) are unofficial and require tier1 corroboration.",
+    "Market prices are unadjusted (dividends/splits not adjusted in price series).",
+    "No intraday tick data; analysis uses daily bars and delayed/cached snapshot only."
+  ],
+  "degraded_mode": {
+    "active": false,
+    "message": null,
+    "reasons": []
+  },
+  "linter_actions": [],
+  "calibration_notes": "The rule-based component has not shown predictive edge over a 50% baseline in a limited, overlapping historical sample (n=132, hit rate 45.5%, Brier 0.2598 vs 0.25); treat probabilities as weak signals, not predictions.",
+  "judge_model_tier": "fast",
+  "debaters_model_tier": "fast",
+  "llm_summary": {
+    "calls_this_run": 4,
+    "cache_hits_this_run": 0,
+    "models_used": [
+      "gemini-3.5-flash-lite"
+    ],
+    "tokens_by_model": {
+      "gemini-3.5-flash-lite": {
+        "in": 23260,
+        "out": 2247
+      }
+    },
+    "retries_total": 0,
+    "fallbacks_total": 1,
+    "report_cache_hit": false
+  },
+  "timings": {
+    "market_data_ms": 4012.86,
+    "fact_sheet_ms": 53.43,
+    "debate_ms": 5820.46,
+    "judge_ms": 2872.18,
+    "forecast_ms": 2.03,
+    "total_ms": 26809.93
+  },
+  "from_cache": false,
+  "risk_and_portfolio": {
+    "paper_trading_only": true,
+    "current_portfolio": {
+      "portfolio_id": "paper-default",
+      "base_currency": "INR",
+      "starting_capital": 1000000.0,
+      "cash": 1000000.0,
+      "holdings": [],
+      "total_value": 1000000.0,
+      "as_of": "2026-12-10T05:00:51.784369+00:00",
+      "price_basis": "unadjusted close",
+      "paper_trading_only": true
+    },
+    "proposed_target_weight_pct": 16.69,
+    "within_limits": true,
+    "limit_status": [
+      {
+        "limit_name": "max_position_pct",
+        "limit_value": 25.0,
+        "current_value": 0.0,
+        "compliant": true,
+        "detail": "Largest single position is 0.00% (cap 25.0%)."
+      },
+      {
+        "limit_name": "max_sector_pct",
+        "limit_value": 40.0,
+        "current_value": 0.0,
+        "compliant": true,
+        "detail": "Largest sector exposure is 0.00% (cap 40.0%)."
+      },
+      {
+        "limit_name": "min_cash_pct",
+        "limit_value": 10.0,
+        "current_value": 100.0,
+        "compliant": true,
+        "detail": "Cash buffer is 100.00% (floor 10.0%)."
+      }
+    ],
+    "sector_exposure_after_pct": 16.69,
+    "stress_results": [
+      {
+        "scenario_id": "market_minus_10",
+        "name": "Market Shock (Nifty -10%)",
+        "description": "Applies a -10% Nifty 50 shock scaled by each holding's historical beta.",
+        "assumptions": [
+          "Nifty 50 return = -10.0%",
+          "Holding impact = -10.0% * beta (fallback beta=1.0)."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      },
+      {
+        "scenario_id": "rate_plus_50bps",
+        "name": "Rate Shock (+50 bps)",
+        "description": "Applies +50 bps policy-rate sector price impacts.",
+        "assumptions": [
+          "Analyst assumption for demonstration, not estimated from data.",
+          "Sector impacts per +50 bps: Banking -3.0%, Energy -1.5%, IT +0.5%, Pharma +0.5%."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      },
+      {
+        "scenario_id": "rate_plus_100bps",
+        "name": "Rate Shock (+100 bps)",
+        "description": "Applies +100 bps policy-rate sector price impacts (2x +50 bps scaling).",
+        "assumptions": [
+          "Analyst assumption for demonstration, not estimated from data.",
+          "Linear 2x scaling of +50 bps sector assumptions."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      },
+      {
+        "scenario_id": "historical_worst_4w",
+        "name": "Historical Worst 4-Week Loss",
+        "description": "Applies the worst rolling 4-week portfolio loss from ~1y history.",
+        "assumptions": [
+          "Worst 4-week historical portfolio window = 0.00%.",
+          "Cash earns 0% during shock."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      },
+      {
+        "scenario_id": "combined_market_rate",
+        "name": "Combined Shock (Nifty -10% + Rate +50 bps)",
+        "description": "Simultaneous -10% equity market drop and +50 bps rate hike.",
+        "assumptions": [
+          "Additive combination of Nifty -10% (beta-scaled) and +50 bps sector sensitivity."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      }
+    ],
+    "guard_status": {
+      "triggered_by_stress": false,
+      "breached_scenarios": [],
+      "actions": [],
+      "target_cash_pct": 100.0,
+      "notes": [
+        "All required stress scenarios are within the drawdown limit."
+      ]
+    },
+    "scenario_stress_impacts": [],
+    "risk_notes": [
+      "Paper trading only — no auto-trades executed.",
+      "Proposed target weight for RELIANCE.NS: 16.69% (cap 25.0%).",
+      "Projected Energy sector exposure after proposal: 16.69% (cap 40.0%).",
+      "Current paper portfolio is 100% cash (INR 10,00,000); stress impact on current holdings is 0.0%."
+    ]
+  },
+  "plain_language_summary": null
+}

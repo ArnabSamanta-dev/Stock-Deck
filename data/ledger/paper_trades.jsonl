@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-10T05:26:09.992963+00:00", "paper_trading_only": true, "action": "paper_order", "ticker": "RELIANCE.NS", "side": "buy", "quantity": 128, "price": 1324.9, "fee_inr": 169.59}
+{"timestamp": "2026-12-10T05:26:09.995701+00:00", "paper_trading_only": true, "action": "paper_order", "ticker": "HDFCBANK.NS", "side": "buy", "quantity": 288, "price": 866.5, "fee_inr": 249.55}
+{"timestamp": "2026-12-10T05:26:09.997674+00:00", "paper_trading_only": true, "action": "paper_order", "ticker": "TCS.NS", "side": "buy", "quantity": 92, "price": 2693.0, "fee_inr": 247.76}
+{"timestamp": "2026-12-10T05:26:09.999638+00:00", "paper_trading_only": true, "action": "paper_order", "ticker": "SUNPHARMA.NS", "side": "buy", "quantity": 110, "price": 1937.1, "fee_inr": 213.08}

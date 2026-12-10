@@ -1,0 +1,11 @@
+{
+  "verdict": "contradicts",
+  "supporting_quote": "The MPC increased the policy repo rate to 6.00 per cent on December 4, 2026.",
+  "passage_ref": "rbi_test_doc:p1",
+  "reason": "RBI increased the rate to 6.00%, contradicting the 4.00% cut claim.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "mock-gemini-fast",
+  "llm_unavailable": false
+}

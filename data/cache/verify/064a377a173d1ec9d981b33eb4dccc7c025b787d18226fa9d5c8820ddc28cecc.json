@@ -1,0 +1,11 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "reason": "The provided passage contains market data for ^NSEI and does not mention or verify the claim.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.8-flash",
+  "llm_unavailable": false
+}

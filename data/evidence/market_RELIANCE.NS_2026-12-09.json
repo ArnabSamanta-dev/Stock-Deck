@@ -1,0 +1,26 @@
+{
+  "doc": {
+    "doc_id": "market:RELIANCE.NS:2026-12-09",
+    "title": "NSE Market Summary — RELIANCE.NS (2026-12-09)",
+    "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp",
+    "publisher": "NSE",
+    "tier": "tier1_official",
+    "retrieved_at": "2026-12-10T04:41:29.646406+00:00",
+    "published_at": "2026-12-09",
+    "ticker": null,
+    "filename": null,
+    "source_type": "market_data"
+  },
+  "passages": [
+    {
+      "doc_id": "market:RELIANCE.NS:2026-12-09",
+      "passage_id": "summary",
+      "text": "NSE market data for RELIANCE.NS as of 2026-12-09: close=1324.90, 1w_return=-1.7938%, 4w_return=0.0378%, 12w_return=3.5887%, rel_strength_4w=-3.6304%, annualized_vol=22.8718%, beta=0.945.",
+      "char_span": [
+        0,
+        186
+      ],
+      "page": null
+    }
+  ]
+}

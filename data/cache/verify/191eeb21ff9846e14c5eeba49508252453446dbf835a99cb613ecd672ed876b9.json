@@ -1,0 +1,11 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "reason": "None of the provided evidence passages mention any imminent liquidity freeze or rumors concerning HDFCBANK.NS.",
+  "fabricated_quote": false,
+  "llm_used": true,
+  "from_cache": false,
+  "model_used": "gemini-3.6-flash",
+  "llm_unavailable": false
+}

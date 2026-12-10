@@ -1,0 +1,355 @@
+{
+  "run_id": "90deb87c0b6e",
+  "ticker": "TCS.NS",
+  "benchmark": "^NSEI",
+  "horizon_weeks": 4,
+  "guardrails": {
+    "paper_trading_only": true,
+    "educational_only": true,
+    "not_sebi_registered": true,
+    "no_guaranteed_returns": true,
+    "disclaimer": "Paper trading and educational research only. Not SEBI-registered investment advice. No guaranteed or assured returns; past performance is not indicative of future results."
+  },
+  "fact_sheet_summary": {
+    "sheet_hash": "b2cc793b05d44a6a",
+    "total_facts": 28,
+    "coverage": {
+      "total_facts": 28,
+      "by_source_type": {
+        "market_data": 11,
+        "official_document_excerpt": 6,
+        "vendor_fundamental_data": 11
+      },
+      "has_tier1_company_results": false,
+      "has_vendor_only_fundamentals": true
+    },
+    "data_freshness": {
+      "market_source": "nse_mcp",
+      "history_source": "nse_mcp",
+      "fetched_at": "2026-12-10T04:48:31.363098+00:00",
+      "latest_bar_date": "2026-12-09",
+      "is_stale": false,
+      "freshness_note": "Live history from nse_mcp fetched at 2026-12-10T04:48:31.363098+00:00; NSE bhavcopy prices are unadjusted; NSE cm market-data quote is delayed ~1-3 minutes."
+    }
+  },
+  "feed_audit": null,
+  "debate": [
+    {
+      "agent": "BullAgent",
+      "stance": "bullish",
+      "arguments": [
+        {
+          "text": "TCS.NS has demonstrated positive relative strength over the 4-week and 12-week periods, outperforming ^NSEI by +5.12% and +11.16% respectively.",
+          "fact_ids": [
+            "market:TCS.NS:2026-12-09:rel_strength_4w",
+            "market:TCS.NS:2026-12-09:rel_strength_12w"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The moving average trend for TCS.NS featuring the 50-day versus 200-day moving average is currently classified as bullish.",
+          "fact_ids": [
+            "market:TCS.NS:2026-12-09:trend_50_200"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "TCS.NS has registered solid absolute return metrics over short-term and medium-term windows, with a 1-week return of +6.77% and a 4-week return of +8.79%.",
+          "fact_ids": [
+            "market:TCS.NS:2026-12-09:return_1w",
+            "market:TCS.NS:2026-12-09:return_4w"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "TCS.NS exhibits an annualized volatility of 29.34% alongside a historical max drawdown of -40.37%.",
+        "Macroeconomic adjustments, including the Reserve Bank of India MPC increasing the policy repo rate to 6.00 per cent, could introduce broader market volatility."
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    },
+    {
+      "agent": "BearAgent",
+      "stance": "bearish",
+      "arguments": [
+        {
+          "text": "TCS.NS has exhibited a high annualized volatility of 29.34% and experienced a maximum drawdown of -40.37%, demonstrating significant historical downside risks over the window.",
+          "fact_ids": [
+            "market:TCS.NS:2026-12-09:volatility",
+            "market:TCS.NS:2026-12-09:max_drawdown"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The Reserve Bank of India's Monetary Policy Committee voted to increase the policy repo rate by 50 bps to 6.00 per cent and retained a stance of calibrated tightening, altering macroeconomic conditions and raising interest rate pressures.",
+          "fact_ids": [
+            "rbi_mpc_2026_12_04:p4"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "Adverse macroeconomic policy changes and interest rate hikes by the RBI impacting growth expectations.",
+        "High historical volatility and potential for steep drawdowns during market corrections."
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    },
+    {
+      "agent": "ForensicSkepticAgent",
+      "stance": "skeptic",
+      "arguments": [
+        {
+          "text": "TCS.NS has demonstrated positive momentum with a 4-week return of +8.79% and a 4-week relative strength vs ^NSEI of +5.12%, supported by a bullish 50-day vs 200-day moving average trend.",
+          "fact_ids": [
+            "market:TCS.NS:2026-12-09:return_4w",
+            "market:TCS.NS:2026-12-09:rel_strength_4w",
+            "market:TCS.NS:2026-12-09:trend_50_200"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The Reserve Bank of India MPC increased the policy repo rate by 50 bps to 6.00 per cent and retained a calibrated tightening stance, introducing macroeconomic tightening headwinds that require careful risk management.",
+          "fact_ids": [
+            "rbi_mpc_2026_12_04:p4",
+            "rbi_mpc_2026_12_04:p7"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "TCS.NS exhibits significant volatility with an annualized volatility figure of 29.34% and a historical max drawdown of -40.37% over the analyzed window.",
+          "fact_ids": [
+            "market:TCS.NS:2026-12-09:volatility",
+            "market:TCS.NS:2026-12-09:max_drawdown"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "Absence of tier1_official company quarterly results in the evidence store forces reliance on unverified vendor fundamental data.",
+        "Macroeconomic policy shifts including RBI repo rate hikes to 6.00% can impact overall market liquidity and valuations."
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    }
+  ],
+  "verdict": {
+    "direction": "outperform",
+    "judge_probability": 0.58,
+    "rationale": "TCS.NS exhibits solid momentum and relative strength over both 4-week (+5.12%) and 12-week (+11.16%) horizons compared to benchmark ^NSEI, alongside a bullish 50-day versus 200-day moving average trend. Although macro headwinds exist due to the RBI MPC hiking the repo rate to 6.00% and the stock carries a high annualized volatility of 29.34%, the technical momentum and deterministic quant heuristic support a moderate probability of outperforming the benchmark over the 4-week horizon.",
+    "rationale_fact_ids": [
+      "market:TCS.NS:2026-12-09:rel_strength_4w",
+      "market:TCS.NS:2026-12-09:rel_strength_12w",
+      "market:TCS.NS:2026-12-09:trend_50_200",
+      "market:TCS.NS:2026-12-09:volatility",
+      "rbi_mpc_2026_12_04:p4"
+    ],
+    "key_drivers": [
+      {
+        "driver": "Bullish 50-day versus 200-day moving average trend",
+        "fact_ids": [
+          "market:TCS.NS:2026-12-09:trend_50_200"
+        ]
+      },
+      {
+        "driver": "Macroeconomic tightening through RBI repo rate hikes to 6.00%",
+        "fact_ids": [
+          "rbi_mpc_2026_12_04:p4"
+        ]
+      },
+      {
+        "driver": "High historical volatility and drawdowns",
+        "fact_ids": [
+          "market:TCS.NS:2026-12-09:volatility",
+          "market:TCS.NS:2026-12-09:max_drawdown"
+        ]
+      }
+    ],
+    "what_would_change_my_mind": [
+      "A decisive breakdown below the 200-day moving average indicating trend reversal.",
+      "A sharp deterioration in macroeconomic liquidity conditions or unexpected negative policy measures.",
+      "A significant widening of underperformance in relative strength metrics against ^NSEI."
+    ],
+    "uncertainty_flags": [
+      "Absence of tier1 official company quarterly financial statements in the evidence store.",
+      "Reliance on vendor fundamental data for valuation and margins.",
+      "Unadjusted historical price series for corporate actions."
+    ],
+    "model_used": "gemini-3.5-flash-lite",
+    "llm_used": true
+  },
+  "forecast": {
+    "question": "Probability that TCS.NS's price return over the next 4 weeks exceeds the Nifty 50 (^NSEI) price return over the same period",
+    "final_probability": 0.5431,
+    "direction": "outperform",
+    "components": {
+      "judge_probability": 0.58,
+      "quant_probability": 0.574,
+      "weights": {
+        "judge": 0.5,
+        "quant": 0.5
+      },
+      "evidence_shrink_factor": 0.56,
+      "final_probability": 0.5431,
+      "clamp_range": [
+        0.35,
+        0.65
+      ],
+      "notes": [
+        "Quant component is a transparent heuristic (not a trained model), clamped to [0.40, 0.60].",
+        "4w RS (+5.12%) -> +0.0205",
+        "12w RS (+11.16%) -> +0.0335",
+        "MA trend (bullish) -> +0.0200",
+        "Blended 0.50*judge(0.5800) + 0.50*quant(0.5740) = 0.5770.",
+        "No tier1 company results evidence: applied 0.7x shrink toward 0.50.",
+        "Vendor-only fundamentals: applied 0.8x shrink toward 0.50."
+      ]
+    },
+    "horizon_weeks": 4,
+    "issued_at": "2026-12-10T04:48:44.146550+00:00",
+    "benchmark_level_at_issue": 25963.35,
+    "ticker_price_at_issue": 2693.0,
+    "price_basis": "unadjusted price return, dividends ignored"
+  },
+  "claims": [
+    {
+      "claim": "Bullish 50-day versus 200-day moving average trend",
+      "fact_ids": [
+        "market:TCS.NS:2026-12-09:trend_50_200"
+      ],
+      "verbatim_excerpt": "TCS.NS 50-day vs 200-day moving average trend is bullish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "Macroeconomic tightening through RBI repo rate hikes to 6.00%",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "High historical volatility and drawdowns",
+      "fact_ids": [
+        "market:TCS.NS:2026-12-09:volatility",
+        "market:TCS.NS:2026-12-09:max_drawdown"
+      ],
+      "verbatim_excerpt": "TCS.NS annualized volatility is 29.34%.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "TCS.NS has demonstrated positive relative strength over the 4-week and 12-week periods, outperforming ^NSEI by +5.12% and +11.16% respectively.",
+      "fact_ids": [
+        "market:TCS.NS:2026-12-09:rel_strength_4w",
+        "market:TCS.NS:2026-12-09:rel_strength_12w"
+      ],
+      "verbatim_excerpt": "TCS.NS 4-week relative strength vs ^NSEI is +5.12%.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "The moving average trend for TCS.NS featuring the 50-day versus 200-day moving average is currently classified as bullish.",
+      "fact_ids": [
+        "market:TCS.NS:2026-12-09:trend_50_200"
+      ],
+      "verbatim_excerpt": "TCS.NS 50-day vs 200-day moving average trend is bullish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "TCS.NS has registered solid absolute return metrics over short-term and medium-term windows, with a 1-week return of +6.77% and a 4-week return of +8.79%.",
+      "fact_ids": [
+        "market:TCS.NS:2026-12-09:return_1w",
+        "market:TCS.NS:2026-12-09:return_4w"
+      ],
+      "verbatim_excerpt": "TCS.NS 1-week (5 trading days) return is +6.77%.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "TCS.NS has exhibited a high annualized volatility of 29.34% and experienced a maximum drawdown of -40.37%, demonstrating significant historical downside risks over the window.",
+      "fact_ids": [
+        "market:TCS.NS:2026-12-09:volatility",
+        "market:TCS.NS:2026-12-09:max_drawdown"
+      ],
+      "verbatim_excerpt": "TCS.NS annualized volatility is 29.34%.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "The Reserve Bank of India's Monetary Policy Committee voted to increase the policy repo rate by 50 bps to 6.00 per cent and retained a stance of calibrated tightening, altering macroeconomic conditions and raising interest rate pressures.",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "TCS.NS has demonstrated positive momentum with a 4-week return of +8.79% and a 4-week relative strength vs ^NSEI of +5.12%, supported by a bullish 50-day vs 200-day moving average trend.",
+      "fact_ids": [
+        "market:TCS.NS:2026-12-09:return_4w",
+        "market:TCS.NS:2026-12-09:rel_strength_4w",
+        "market:TCS.NS:2026-12-09:trend_50_200"
+      ],
+      "verbatim_excerpt": "TCS.NS 4-week (20 trading days) return is +8.79%.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "The Reserve Bank of India MPC increased the policy repo rate by 50 bps to 6.00 per cent and retained a calibrated tightening stance, introducing macroeconomic tightening headwinds that require careful risk management.",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4",
+        "rbi_mpc_2026_12_04:p7"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "TCS.NS exhibits significant volatility with an annualized volatility figure of 29.34% and a historical max drawdown of -40.37% over the analyzed window.",
+      "fact_ids": [
+        "market:TCS.NS:2026-12-09:volatility",
+        "market:TCS.NS:2026-12-09:max_drawdown"
+      ],
+      "verbatim_excerpt": "TCS.NS annualized volatility is 29.34%.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    }
+  ],
+  "diff": null,
+  "scenario_forecasts": [],
+  "evidence_gaps": [
+    "No tier1_official company quarterly results excerpt in evidence store for TCS.NS.",
+    "Company fundamental metrics rely on unofficial vendor data (tier3_vendor) only.",
+    "Market prices are unadjusted (dividends/splits not adjusted in price series).",
+    "No intraday tick data; analysis uses daily bars and delayed/cached snapshot only."
+  ],
+  "degraded_mode": {
+    "active": false,
+    "message": null,
+    "reasons": []
+  },
+  "linter_actions": [],
+  "llm_summary": {
+    "calls_this_run": 4,
+    "cache_hits_this_run": 0,
+    "models_used": [
+      "gemini-3.5-flash-lite"
+    ],
+    "report_cache_hit": false
+  },
+  "timings": {
+    "market_data_ms": 3007.63,
+    "fact_sheet_ms": 17.37,
+    "debate_ms": 3438.55,
+    "judge_ms": 8420.5,
+    "forecast_ms": 2.18,
+    "total_ms": 14888.05
+  },
+  "from_cache": false,
+  "risk_and_portfolio": null,
+  "plain_language_summary": null
+}

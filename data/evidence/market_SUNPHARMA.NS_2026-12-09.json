@@ -1,0 +1,26 @@
+{
+  "doc": {
+    "doc_id": "market:SUNPHARMA.NS:2026-12-09",
+    "title": "NSE Market Summary — SUNPHARMA.NS (2026-12-09)",
+    "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp",
+    "publisher": "NSE",
+    "tier": "tier1_official",
+    "retrieved_at": "2026-12-10T04:41:29.646406+00:00",
+    "published_at": "2026-12-09",
+    "ticker": null,
+    "filename": null,
+    "source_type": "market_data"
+  },
+  "passages": [
+    {
+      "doc_id": "market:SUNPHARMA.NS:2026-12-09",
+      "passage_id": "summary",
+      "text": "NSE market data for SUNPHARMA.NS as of 2026-12-09: close=1937.10, 1w_return=2.1947%, 4w_return=1.7117%, 12w_return=3.8715%, rel_strength_4w=-1.9565%, annualized_vol=19.5109%, beta=0.5061.",
+      "char_span": [
+        0,
+        187
+      ],
+      "page": null
+    }
+  ]
+}

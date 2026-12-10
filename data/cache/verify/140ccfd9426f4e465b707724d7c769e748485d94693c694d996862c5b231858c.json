@@ -1,0 +1,12 @@
+{
+  "verdict": "no_evidence",
+  "supporting_quote": "",
+  "passage_ref": "",
+  "sentence_ids": [],
+  "reason": "The provided passages contain corporate action data, profit margins, operating margins, market capitalization, dividend yields, and market index closes, but none mention any imminent liquidity freeze for HDFCBANK.NS.",
+  "fabricated_quote": false,
+  "llm_used": false,
+  "from_cache": true,
+  "model_used": "gemini-3.5-flash-lite",
+  "llm_unavailable": false
+}

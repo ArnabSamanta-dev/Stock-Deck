@@ -1,0 +1,22 @@
+{
+  "_note": "Analyst assumption for demonstration, not estimated from data.",
+  "rate_bps_unit": 50,
+  "sectors": {
+    "Banking": {
+      "price_impact_per_50bps_hike": -0.03,
+      "rationale": "Higher policy rates can compress near-term net interest margins via deposit repricing and mark-to-market treasury impact."
+    },
+    "Energy": {
+      "price_impact_per_50bps_hike": -0.015,
+      "rationale": "Higher discount rates and borrowing costs weigh modestly on capital-intensive energy and telecom capex."
+    },
+    "IT": {
+      "price_impact_per_50bps_hike": 0.005,
+      "rationale": "Net-cash balance sheets earn slightly higher treasury yields and revenues are largely USD-linked."
+    },
+    "Pharma": {
+      "price_impact_per_50bps_hike": 0.005,
+      "rationale": "Defensive healthcare demand is insulated from domestic rate hikes and net-cash balances benefit slightly."
+    }
+  }
+}
