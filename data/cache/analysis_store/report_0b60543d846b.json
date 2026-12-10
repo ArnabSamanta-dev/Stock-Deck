@@ -1,0 +1,481 @@
+{
+  "run_id": "0b60543d846b",
+  "ticker": "HDFCBANK.NS",
+  "benchmark": "^NSEI",
+  "horizon_weeks": 4,
+  "guardrails": {
+    "paper_trading_only": true,
+    "educational_only": true,
+    "not_sebi_registered": true,
+    "no_guaranteed_returns": true,
+    "disclaimer": "Paper trading and educational research only. Not SEBI-registered investment advice. No guaranteed or assured returns; past performance is not indicative of future results."
+  },
+  "fact_sheet_summary": {
+    "sheet_hash": "cf0380b2b75c5f43",
+    "total_facts": 27,
+    "coverage": {
+      "total_facts": 27,
+      "by_source_type": {
+        "market_data": 11,
+        "official_document_excerpt": 6,
+        "vendor_fundamental_data": 10
+      },
+      "has_tier1_company_results": true,
+      "has_vendor_only_fundamentals": false
+    },
+    "data_freshness": {
+      "market_source": "nse_mcp",
+      "history_source": "nse_mcp",
+      "fetched_at": "2026-12-10T09:16:22.277854+00:00",
+      "latest_bar_date": "2026-12-09",
+      "is_stale": false,
+      "freshness_note": "Live history from nse_mcp fetched at 2026-12-10T09:16:22.277854+00:00; NSE bhavcopy prices are unadjusted; NSE cm market-data quote is delayed ~1-3 minutes."
+    }
+  },
+  "feed_audit": null,
+  "debate": [
+    {
+      "agent": "BullAgent",
+      "stance": "bullish",
+      "arguments": [
+        {
+          "text": "HDFCBANK.NS has shown strong short-term price momentum, posting a 4-week return of +8.56% and a 12-week return of +26.11%.",
+          "fact_ids": [
+            "market:HDFCBANK.NS:2026-12-09:return_4w",
+            "market:HDFCBANK.NS:2026-12-09:return_12w"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The stock has demonstrated positive relative strength over the broader benchmark, recording a 4-week relative strength vs ^NSEI of +4.90% and 12-week relative strength of +15.30%.",
+          "fact_ids": [
+            "market:HDFCBANK.NS:2026-12-09:rel_strength_4w",
+            "market:HDFCBANK.NS:2026-12-09:rel_strength_12w"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "HDFCBANK.NS 50-day vs 200-day moving average trend is bearish.",
+        "HDFCBANK.NS beta vs ^NSEI is 1.28, which could introduce higher volatility relative to the benchmark.",
+        "HDFCBANK.NS annualized volatility is 22.26% with a max drawdown over window of -32.62%."
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    },
+    {
+      "agent": "BearAgent",
+      "stance": "bearish",
+      "arguments": [
+        {
+          "text": "The Reserve Bank of India MPC voted to increase the policy repo rate by 50 bps to 6.00 per cent, alongside retaining a stance of calibrated tightening, presenting a significant rate sensitivity and tightening risk for banking operations [rbi_mpc_2026_12_04:p4].",
+          "fact_ids": [
+            "rbi_mpc_2026_12_04:p4"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The 50 basis point hike to 6.00 per cent was enacted because headline CPI inflation is expected to average almost 5.8 per cent in the next three quarters, creating broader macroeconomic headwinds that may constrain banking margins and credit growth [rbi_mpc_2026_10_07:p6, rbi_mpc_2026_12_04:p7].",
+          "fact_ids": [
+            "rbi_mpc_2026_10_07:p6",
+            "rbi_mpc_2026_12_04:p7"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "Continued monetary policy tightening by the RBI via policy repo rate increases leading to higher borrowing costs and margin compression.",
+        "Persistent inflationary pressures with headline CPI averaging near 5.8 per cent impacting broader financial sector demand.",
+        "Adverse moving average trends and elevated annualized volatility of 22.26% increasing downside price vulnerability over the 4-week horizon."
+      ],
+      "dropped_arguments": [
+        {
+          "text": "Technical indicators point to underlying structural weakness as HDFCBANK.NS exhibits a bearish trend between its 50-day and 200-day moving averages, compounded by an annualized volatility of 22.26% and a max drawdown of -32.62% [market:HDFCBANK.NS:2026-12-09:trend_50_200, market:HDFCBANK.NS:2026-12-09:volatility, market:HDFCBANK.NS:2026-12-09:max_drawdown].",
+          "fact_ids": [
+            "market:HDFCBANK.NS:2026-12-09:trend_50_200",
+            "market:HDFCBANK.NS:2026-12-09:volatility",
+            "market:HDFCBANK.NS:2026-12-09:max_drawdown"
+          ],
+          "reason": "date_(2026, 12, 9)_not_in_cited_facts"
+        }
+      ],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    },
+    {
+      "agent": "ForensicSkepticAgent",
+      "stance": "skeptic",
+      "arguments": [
+        {
+          "text": "The 50-day vs 200-day moving average trend is bearish despite a 4-week relative strength vs ^NSEI of +4.90% and a 4-week return of +8.56%.",
+          "fact_ids": [
+            "market:HDFCBANK.NS:2026-12-09:trend_50_200",
+            "market:HDFCBANK.NS:2026-12-09:rel_strength_4w",
+            "market:HDFCBANK.NS:2026-12-09:return_4w"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The Reserve Bank of India MPC voted to increase the policy repo rate by 50 bps to 6.00 per cent, which introduces conflicting monetary signals compared to the vendor fundamental metrics.",
+          "fact_ids": [
+            "rbi_mpc_2026_12_04:p4",
+            "vendor_yfinance_hdfcbank:trailingPE"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Vendor valuation and ratio metrics are unofficial and require tier1 corroboration.",
+          "fact_ids": [
+            "vendor_yfinance_hdfcbank:forwardPE"
+          ],
+          "confidence": "high"
+        }
+      ],
+      "key_risks": [
+        "Unverified vendor data sources for fundamental financial metrics",
+        "Bearer of bearish 50-day vs 200-day moving average trend",
+        "Changes in RBI policy repo rate to 6.00 per cent affecting banking sector dynamics"
+      ],
+      "dropped_arguments": [],
+      "model_used": "gemini-3.5-flash-lite",
+      "llm_used": true,
+      "failed": false,
+      "failure_reason": null
+    }
+  ],
+  "verdict": {
+    "direction": "outperform",
+    "direction_label": "Slight outperform tilt",
+    "judge_probability": 0.55,
+    "rationale": "HDFC Bank displays solid recent momentum with a 4-week relative strength of +4.90% and 12-week relative strength of +15.30% against Nifty 50. While the Reserve Bank of India's 50 bps repo rate hike to 6.00% and a bearish 50-day vs 200-day moving average trend introduce headwinds, recent short-term price strength supports slight outperformance over a 4-week horizon.",
+    "rationale_fact_ids": [
+      "market:HDFCBANK.NS:2026-12-09:rel_strength_4w",
+      "market:HDFCBANK.NS:2026-12-09:rel_strength_12w",
+      "rbi_mpc_2026_12_04:p4",
+      "market:HDFCBANK.NS:2026-12-09:trend_50_200"
+    ],
+    "key_drivers": [
+      {
+        "driver": "RBI policy repo rate increase to 6.00% creating financial sector cost headwinds",
+        "fact_ids": [
+          "rbi_mpc_2026_12_04:p4",
+          "rbi_mpc_2026_10_07:p6"
+        ]
+      },
+      {
+        "driver": "Persistent long-term bearish trend between 50-day and 200-day moving averages",
+        "fact_ids": [
+          "market:HDFCBANK.NS:2026-12-09:trend_50_200"
+        ]
+      }
+    ],
+    "what_would_change_my_mind": [
+      "A reversal of 4-week relative strength momentum into negative territory against ^NSEI.",
+      "Accelerated monetary tightening by RBI leading to sharper net interest margin contraction.",
+      "A positive crossover in moving average trends confirming sustained structural upside."
+    ],
+    "uncertainty_flags": [
+      "Impact of RBI calibrated tightening policy on net interest margins over coming quarters.",
+      "Absence of official tier 1 fundamental banking metrics in dataset."
+    ],
+    "model_used": "gemini-3.6-flash",
+    "llm_used": true
+  },
+  "forecast": {
+    "question": "Probability that HDFCBANK.NS's price return over the next 4 weeks exceeds the Nifty 50 (^NSEI) price return over the same period",
+    "final_probability": 0.5474,
+    "direction": "neutral",
+    "direction_label": "No meaningful edge (neutral)",
+    "components": {
+      "judge_probability": 0.55,
+      "quant_probability": 0.5396,
+      "weights": {
+        "judge": 0.75,
+        "quant": 0.25
+      },
+      "evidence_shrink_factor": 1.0,
+      "final_probability": 0.5474,
+      "clamp_range": [
+        0.35,
+        0.65
+      ],
+      "notes": [
+        "Quant component is a transparent heuristic (not a trained model), clamped to [0.40, 0.60].",
+        "4w RS (+4.90%) -> +0.0196",
+        "12w RS (+15.30%) -> +0.0400",
+        "MA trend (bearish) -> -0.0200",
+        "Blended 0.75*judge(0.5500) + 0.25*quant(0.5396) = 0.5474."
+      ]
+    },
+    "horizon_weeks": 4,
+    "issued_at": "2026-12-10T09:17:04.729264+00:00",
+    "benchmark_level_at_issue": 25963.35,
+    "ticker_price_at_issue": 866.5,
+    "price_basis": "unadjusted price return, dividends ignored"
+  },
+  "claims": [
+    {
+      "claim": "RBI policy repo rate increase to 6.00% creating financial sector cost headwinds",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4",
+        "rbi_mpc_2026_10_07:p6"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "Persistent long-term bearish trend between 50-day and 200-day moving averages",
+      "fact_ids": [
+        "market:HDFCBANK.NS:2026-12-09:trend_50_200"
+      ],
+      "verbatim_excerpt": "HDFCBANK.NS 50-day vs 200-day moving average trend is bearish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "HDFCBANK.NS has shown strong short-term price momentum, posting a 4-week return of +8.56% and a 12-week return of +26.11%.",
+      "fact_ids": [
+        "market:HDFCBANK.NS:2026-12-09:return_4w",
+        "market:HDFCBANK.NS:2026-12-09:return_12w"
+      ],
+      "verbatim_excerpt": "HDFCBANK.NS 4-week (20 trading days) return is +8.56%.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "The stock has demonstrated positive relative strength over the broader benchmark, recording a 4-week relative strength vs ^NSEI of +4.90% and 12-week relative strength of +15.30%.",
+      "fact_ids": [
+        "market:HDFCBANK.NS:2026-12-09:rel_strength_4w",
+        "market:HDFCBANK.NS:2026-12-09:rel_strength_12w"
+      ],
+      "verbatim_excerpt": "HDFCBANK.NS 4-week relative strength vs ^NSEI is +4.90%.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "The Reserve Bank of India MPC voted to increase the policy repo rate by 50 bps to 6.00 per cent, alongside retaining a stance of calibrated tightening, presenting a significant rate sensitivity and tightening risk for banking operations [rbi_mpc_2026_12_04:p4].",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "The 50 basis point hike to 6.00 per cent was enacted because headline CPI inflation is expected to average almost 5.8 per cent in the next three quarters, creating broader macroeconomic headwinds that may constrain banking margins and credit growth [rbi_mpc_2026_10_07:p6, rbi_mpc_2026_12_04:p7].",
+      "fact_ids": [
+        "rbi_mpc_2026_10_07:p6",
+        "rbi_mpc_2026_12_04:p7"
+      ],
+      "verbatim_excerpt": "11. In the light of available data, it is clear that inflation and its outlook are not benign as they were last year with headline CPI inflation expected to average almost 5.8 per cent in the next three quarters and core inflation projected at 4.4 per cent this year. In this milieu, recalibrating the policy rate is imperative.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63742"
+    },
+    {
+      "claim": "The 50-day vs 200-day moving average trend is bearish despite a 4-week relative strength vs ^NSEI of +4.90% and a 4-week return of +8.56%.",
+      "fact_ids": [
+        "market:HDFCBANK.NS:2026-12-09:trend_50_200",
+        "market:HDFCBANK.NS:2026-12-09:rel_strength_4w",
+        "market:HDFCBANK.NS:2026-12-09:return_4w"
+      ],
+      "verbatim_excerpt": "HDFCBANK.NS 50-day vs 200-day moving average trend is bearish.",
+      "url": "https://mcp.nseindia.in/bhavcopy/cm/mcp"
+    },
+    {
+      "claim": "The Reserve Bank of India MPC voted to increase the policy repo rate by 50 bps to 6.00 per cent, which introduces conflicting monetary signals compared to the vendor fundamental metrics.",
+      "fact_ids": [
+        "rbi_mpc_2026_12_04:p4",
+        "vendor_yfinance_hdfcbank:trailingPE"
+      ],
+      "verbatim_excerpt": "2. After a detailed assessment of the evolving macroeconomic and financial developments and the outlook, the MPC voted to increase the policy repo rate under the liquidity adjustment facility (LAF) by 50 bps to 6.00 per cent. Consequently, the standing deposit facility (SDF) rate stands adjusted at 5.75 per cent and the marginal standing facility (MSF) rate and the Bank Rate at 6.25 per cent. The MPC also decided to retain the stance of calibrated tightening.",
+      "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64116"
+    },
+    {
+      "claim": "Vendor valuation and ratio metrics are unofficial and require tier1 corroboration.",
+      "fact_ids": [
+        "vendor_yfinance_hdfcbank:forwardPE"
+      ],
+      "verbatim_excerpt": "HDFCBANK.NS Forward P/E ratio: 14.027592 (Yahoo Finance via yfinance, unofficial).",
+      "url": "https://finance.yahoo.com/quote/HDFCBANK.NS"
+    }
+  ],
+  "diff": {
+    "previous_probability": 0.5399,
+    "new_probability": 0.5474,
+    "delta": 0.0075,
+    "direction_changed": false,
+    "claims_added": [],
+    "claims_removed": [],
+    "explanation": "Probability moved from 0.5399 to 0.5474 (delta +0.0075).",
+    "reason_codes": [],
+    "item_reason_codes": {}
+  },
+  "scenario_forecasts": [],
+  "evidence_gaps": [
+    "Vendor valuation/ratio metrics (tier3_vendor) are unofficial and require tier1 corroboration.",
+    "Market prices are unadjusted (dividends/splits not adjusted in price series).",
+    "No intraday tick data; analysis uses daily bars and delayed/cached snapshot only."
+  ],
+  "degraded_mode": {
+    "active": false,
+    "message": null,
+    "reasons": []
+  },
+  "linter_actions": [],
+  "calibration_notes": "The rule-based component has not shown predictive edge over a 50% baseline in a limited, overlapping historical sample (n=132, hit rate 45.5%, Brier 0.2598 vs 0.25); treat probabilities as weak signals, not predictions.",
+  "judge_model_tier": "fallback",
+  "debaters_model_tier": "fast",
+  "llm_summary": {
+    "calls_this_run": 8,
+    "cache_hits_this_run": 0,
+    "models_used": [
+      "gemini-3.5-flash-lite",
+      "gemini-3.6-flash"
+    ],
+    "tokens_by_model": {
+      "gemini-3.6-flash": {
+        "in": 3697,
+        "out": 555
+      },
+      "gemini-3.5-flash-lite": {
+        "in": 8024,
+        "out": 1463
+      }
+    },
+    "retries_total": 2,
+    "fallbacks_total": 2,
+    "report_cache_hit": false
+  },
+  "timings": {
+    "market_data_ms": 3388.0,
+    "fact_sheet_ms": 18.72,
+    "debate_ms": 4517.32,
+    "judge_ms": 37232.72,
+    "forecast_ms": 1.27,
+    "total_ms": 55791.69
+  },
+  "from_cache": false,
+  "risk_and_portfolio": {
+    "paper_trading_only": true,
+    "current_portfolio": {
+      "portfolio_id": "paper-default",
+      "base_currency": "INR",
+      "starting_capital": 1000000.0,
+      "cash": 1000000.0,
+      "holdings": [],
+      "total_value": 1000000.0,
+      "as_of": "2026-12-10T09:17:15.362110+00:00",
+      "price_basis": "unadjusted close",
+      "paper_trading_only": true
+    },
+    "proposed_target_weight_pct": 24.96,
+    "within_limits": true,
+    "limit_status": [
+      {
+        "limit_name": "max_position_pct",
+        "limit_value": 25.0,
+        "current_value": 0.0,
+        "compliant": true,
+        "detail": "Largest single position is 0.00% (cap 25.0%)."
+      },
+      {
+        "limit_name": "max_sector_pct",
+        "limit_value": 40.0,
+        "current_value": 0.0,
+        "compliant": true,
+        "detail": "Largest sector exposure is 0.00% (cap 40.0%)."
+      },
+      {
+        "limit_name": "min_cash_pct",
+        "limit_value": 10.0,
+        "current_value": 100.0,
+        "compliant": true,
+        "detail": "Cash buffer is 100.00% (floor 10.0%)."
+      }
+    ],
+    "sector_exposure_after_pct": 24.96,
+    "stress_results": [
+      {
+        "scenario_id": "market_minus_10",
+        "name": "Market Shock (Nifty -10%)",
+        "description": "Applies a -10% Nifty 50 shock scaled by each holding's historical beta.",
+        "assumptions": [
+          "Nifty 50 return = -10.0%",
+          "Holding impact = -10.0% * beta (fallback beta=1.0)."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      },
+      {
+        "scenario_id": "rate_plus_50bps",
+        "name": "Rate Shock (+50 bps)",
+        "description": "Applies +50 bps policy-rate sector price impacts.",
+        "assumptions": [
+          "Analyst assumption for demonstration, not estimated from data.",
+          "Sector impacts per +50 bps: Banking -3.0%, Energy -1.5%, IT +0.5%, Pharma +0.5%."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      },
+      {
+        "scenario_id": "rate_plus_100bps",
+        "name": "Rate Shock (+100 bps)",
+        "description": "Applies +100 bps policy-rate sector price impacts (2x +50 bps scaling).",
+        "assumptions": [
+          "Analyst assumption for demonstration, not estimated from data.",
+          "Linear 2x scaling of +50 bps sector assumptions."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      },
+      {
+        "scenario_id": "historical_worst_4w",
+        "name": "Historical Worst 4-Week Loss",
+        "description": "Applies the worst rolling 4-week portfolio loss from ~1y history.",
+        "assumptions": [
+          "Worst 4-week historical portfolio window = 0.00%.",
+          "Cash earns 0% during shock."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      },
+      {
+        "scenario_id": "combined_market_rate",
+        "name": "Combined Shock (Nifty -10% + Rate +50 bps)",
+        "description": "Simultaneous -10% equity market drop and +50 bps rate hike.",
+        "assumptions": [
+          "Additive combination of Nifty -10% (beta-scaled) and +50 bps sector sensitivity."
+        ],
+        "portfolio_pnl_pct": 0.0,
+        "portfolio_pnl_inr": 0.0,
+        "per_holding_impact": [],
+        "breaches_limit": false
+      }
+    ],
+    "guard_status": {
+      "triggered_by_stress": false,
+      "breached_scenarios": [],
+      "actions": [],
+      "target_cash_pct": 100.0,
+      "notes": [
+        "All required stress scenarios are within the drawdown limit."
+      ]
+    },
+    "scenario_stress_impacts": [],
+    "risk_notes": [
+      "Paper trading only — no auto-trades executed.",
+      "Proposed target weight for HDFCBANK.NS: 24.96% (cap 25.0%).",
+      "Projected Banking sector exposure after proposal: 24.96% (cap 40.0%).",
+      "Current paper portfolio is 100% cash (INR 10,00,000); stress impact on current holdings is 0.0%."
+    ]
+  },
+  "plain_language_summary": null
+}

@@ -1,19 +1,18 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "calls_today": {
-    "primary-m": 1,
-    "backup-m": 1,
-    "fast-m": 24,
-    "gemini-3.8-flash": 2,
-    "gemini-3.7-flash": 2,
-    "gemini-3.6-flash": 20,
-    "gemini-3.5-flash-lite": 124,
-    "gemini-3.5-flash": 5
+    "fast-m": 4,
+    "gemini-3.5-flash-lite": 57,
+    "gemini-3.8-flash": 12,
+    "gemini-3.7-flash": 12,
+    "gemini-3.6-flash": 16,
+    "gemini-3.5-flash": 9,
+    "gemini-2.5-flash": 4
   },
   "exhausted_until": {
-    "gemini-3.8-flash": "2026-12-10T08:00:00+00:00",
-    "gemini-3.7-flash": "2026-12-10T08:00:00+00:00",
-    "gemini-3.6-flash": "2026-12-10T08:00:00+00:00",
-    "gemini-3.5-flash": "2026-12-10T08:00:00+00:00"
+    "gemini-3.8-flash": "2026-12-11T08:00:00+00:00",
+    "gemini-3.7-flash": "2026-12-11T08:00:00+00:00",
+    "gemini-3.6-flash": "2026-12-11T08:00:00+00:00",
+    "gemini-3.5-flash": "2026-12-11T08:00:00+00:00"
   }
 }

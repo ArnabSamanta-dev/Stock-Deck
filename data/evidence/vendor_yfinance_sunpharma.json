@@ -5,7 +5,7 @@
     "url": "https://finance.yahoo.com/quote/SUNPHARMA.NS",
     "publisher": "Yahoo Finance via yfinance (unofficial)",
     "tier": "tier3_vendor",
-    "retrieved_at": "2026-12-10T04:41:34.468285+00:00",
+    "retrieved_at": "2026-12-10T09:15:30.956579+00:00",
     "published_at": "2026-12-10",
     "ticker": "SUNPHARMA.NS",
     "filename": null,
@@ -65,7 +65,7 @@
     {
       "doc_id": "vendor_yfinance_sunpharma",
       "passage_id": "trailingPE",
-      "text": "SUNPHARMA.NS Trailing P/E ratio: 42.077694 (Yahoo Finance via yfinance, unofficial).",
+      "text": "SUNPHARMA.NS Trailing P/E ratio: 41.929287 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         415,
         499
@@ -75,7 +75,7 @@
     {
       "doc_id": "vendor_yfinance_sunpharma",
       "passage_id": "forwardPE",
-      "text": "SUNPHARMA.NS Forward P/E ratio: 30.864647 (Yahoo Finance via yfinance, unofficial).",
+      "text": "SUNPHARMA.NS Forward P/E ratio: 30.755789 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         500,
         583
@@ -85,7 +85,7 @@
     {
       "doc_id": "vendor_yfinance_sunpharma",
       "passage_id": "marketCap",
-      "text": "SUNPHARMA.NS Market capitalization: 4625917804544 (Yahoo Finance via yfinance, unofficial).",
+      "text": "SUNPHARMA.NS Market capitalization: 4609601961984 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         584,
         675
@@ -95,7 +95,7 @@
     {
       "doc_id": "vendor_yfinance_sunpharma",
       "passage_id": "dividendYield",
-      "text": "SUNPHARMA.NS Dividend yield: 0.84 (Yahoo Finance via yfinance, unofficial).",
+      "text": "SUNPHARMA.NS Dividend yield: 0.83 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         676,
         751

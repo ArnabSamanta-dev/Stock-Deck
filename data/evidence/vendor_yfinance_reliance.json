@@ -5,7 +5,7 @@
     "url": "https://finance.yahoo.com/quote/RELIANCE.NS",
     "publisher": "Yahoo Finance via yfinance (unofficial)",
     "tier": "tier3_vendor",
-    "retrieved_at": "2026-12-10T04:41:34.468285+00:00",
+    "retrieved_at": "2026-12-10T09:15:30.956579+00:00",
     "published_at": "2026-12-10",
     "ticker": "RELIANCE.NS",
     "filename": null,
@@ -65,7 +65,7 @@
     {
       "doc_id": "vendor_yfinance_reliance",
       "passage_id": "trailingPE",
-      "text": "RELIANCE.NS Trailing P/E ratio: 21.825449 (Yahoo Finance via yfinance, unofficial).",
+      "text": "RELIANCE.NS Trailing P/E ratio: 21.352432 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         407,
         490
@@ -75,7 +75,7 @@
     {
       "doc_id": "vendor_yfinance_reliance",
       "passage_id": "forwardPE",
-      "text": "RELIANCE.NS Forward P/E ratio: 17.874712 (Yahoo Finance via yfinance, unofficial).",
+      "text": "RELIANCE.NS Forward P/E ratio: 17.487318 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         491,
         573
@@ -85,7 +85,7 @@
     {
       "doc_id": "vendor_yfinance_reliance",
       "passage_id": "marketCap",
-      "text": "RELIANCE.NS Market capitalization: 17732951080960 (Yahoo Finance via yfinance, unofficial).",
+      "text": "RELIANCE.NS Market capitalization: 17348629102592 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         574,
         665

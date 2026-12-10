@@ -6,6 +6,7 @@ from pathlib import Path
 import uuid
 
 from fastapi import Depends, FastAPI, HTTPException, Query
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 
@@ -38,6 +39,7 @@ from app.schemas.risk import (
 
 BASE_DIR = Path(__file__).resolve().parent
 STATIC_DIR = BASE_DIR / "static"
+FRONTEND_DIST_DIR = BASE_DIR.parent / "frontend" / "dist"
 
 settings = get_settings()
 
@@ -46,7 +48,24 @@ app = FastAPI(
     description="Autonomous AI research desk for Indian retail investors (paper trading only).",
 )
 
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:5173",
+        "http://127.0.0.1:5173",
+        "http://localhost:8000",
+        "http://127.0.0.1:8000",
+        "http://localhost:8001",
+        "http://127.0.0.1:8001",
+    ],
+    allow_credentials=False,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 app.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
+if (FRONTEND_DIST_DIR / "assets").is_dir():
+    app.mount("/assets", StaticFiles(directory=FRONTEND_DIST_DIR / "assets"), name="frontend-assets")
 
 
 @lru_cache
@@ -81,7 +100,10 @@ def health() -> dict[str, str | bool]:
 
 @app.get("/")
 def index() -> FileResponse:
-    """Serve the plain HTML/JS frontend placeholder."""
+    """Serve the built React UI if present, else the static HTML placeholder."""
+    built_index = FRONTEND_DIST_DIR / "index.html"
+    if built_index.is_file():
+        return FileResponse(built_index)
     return FileResponse(STATIC_DIR / "index.html")
 
 
@@ -230,22 +252,16 @@ def analyze_stock(
         raise HTTPException(status_code=400, detail=str(exc))
 
 
-@app.get("/api/analyze/stream")
-def analyze_stock_stream(
-    ticker: str = Query(..., min_length=1),
-    horizon_weeks: int = Query(default=4, ge=1, le=12),
-    use_cache: bool = Query(default=True),
-    engine: AnalysisEngine = Depends(get_analysis_engine),
-) -> StreamingResponse:
-    """Stream stage progress events and final AnalysisReport over Server-Sent Events."""
+def _stream_analysis_sse(payload: AnalysisRequest, engine: AnalysisEngine) -> StreamingResponse:
+    """Shared SSE generator streaming stage progress events and final AnalysisReport."""
     import json
     import queue
     import threading
 
-    if get_universe_stock(ticker) is None:
+    if get_universe_stock(payload.ticker) is None:
         raise HTTPException(
             status_code=404,
-            detail=f"Ticker '{ticker}' is not in the supported promptwaves universe.",
+            detail=f"Ticker '{payload.ticker}' is not in the supported promptwaves universe.",
         )
 
     ev_q: queue.Queue[str | None] = queue.Queue()
@@ -257,10 +273,7 @@ def analyze_stock_stream(
 
     def _worker() -> None:
         try:
-            report = engine.run_analysis(
-                AnalysisRequest(ticker=ticker, horizon_weeks=horizon_weeks, use_cache=use_cache),
-                progress_cb=_on_progress,
-            )
+            report = engine.run_analysis(payload, progress_cb=_on_progress)
             ev_q.put(f"event: report\ndata: {report.model_dump_json()}\n\n")
         except Exception:
             ev_q.put(f"event: error\ndata: {json.dumps({'detail': 'Analysis failed.'})}\n\n")
@@ -277,6 +290,29 @@ def analyze_stock_stream(
             yield item
 
     return StreamingResponse(_gen(), media_type="text/event-stream")
+
+
+@app.get("/api/analyze/stream")
+def analyze_stock_stream(
+    ticker: str = Query(..., min_length=1),
+    horizon_weeks: int = Query(default=4, ge=1, le=12),
+    use_cache: bool = Query(default=True),
+    engine: AnalysisEngine = Depends(get_analysis_engine),
+) -> StreamingResponse:
+    """Stream stage progress events and final AnalysisReport over Server-Sent Events (GET)."""
+    return _stream_analysis_sse(
+        AnalysisRequest(ticker=ticker, horizon_weeks=horizon_weeks, use_cache=use_cache),
+        engine,
+    )
+
+
+@app.post("/api/analyze/stream")
+def analyze_stock_stream_post(
+    payload: AnalysisRequest,
+    engine: AnalysisEngine = Depends(get_analysis_engine),
+) -> StreamingResponse:
+    """Stream stage progress events and final AnalysisReport over Server-Sent Events (POST, supports injected_items)."""
+    return _stream_analysis_sse(payload, engine)
 
 
 @app.get("/api/report/{run_id}", response_model=AnalysisReport)

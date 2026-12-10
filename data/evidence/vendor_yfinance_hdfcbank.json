@@ -5,7 +5,7 @@
     "url": "https://finance.yahoo.com/quote/HDFCBANK.NS",
     "publisher": "Yahoo Finance via yfinance (unofficial)",
     "tier": "tier3_vendor",
-    "retrieved_at": "2026-12-10T04:41:34.468285+00:00",
+    "retrieved_at": "2026-12-10T09:15:30.956579+00:00",
     "published_at": "2026-12-10",
     "ticker": "HDFCBANK.NS",
     "filename": null,
@@ -55,7 +55,7 @@
     {
       "doc_id": "vendor_yfinance_hdfcbank",
       "passage_id": "trailingPE",
-      "text": "HDFCBANK.NS Trailing P/E ratio: 18.943447 (Yahoo Finance via yfinance, unofficial).",
+      "text": "HDFCBANK.NS Trailing P/E ratio: 18.901583 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         328,
         411
@@ -65,7 +65,7 @@
     {
       "doc_id": "vendor_yfinance_hdfcbank",
       "passage_id": "forwardPE",
-      "text": "HDFCBANK.NS Forward P/E ratio: 14.089545 (Yahoo Finance via yfinance, unofficial).",
+      "text": "HDFCBANK.NS Forward P/E ratio: 14.027592 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         412,
         494
@@ -75,7 +75,7 @@
     {
       "doc_id": "vendor_yfinance_hdfcbank",
       "passage_id": "marketCap",
-      "text": "HDFCBANK.NS Market capitalization: 13338840924160 (Yahoo Finance via yfinance, unofficial).",
+      "text": "HDFCBANK.NS Market capitalization: 13280188825600 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         495,
         586
@@ -85,10 +85,10 @@
     {
       "doc_id": "vendor_yfinance_hdfcbank",
       "passage_id": "dividendYield",
-      "text": "HDFCBANK.NS Dividend yield: 1.5 (Yahoo Finance via yfinance, unofficial).",
+      "text": "HDFCBANK.NS Dividend yield: 1.49 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         587,
-        660
+        661
       ],
       "page": null
     },
@@ -97,8 +97,8 @@
       "passage_id": "fiftyTwoWeekRange",
       "text": "HDFCBANK.NS 52-week range: 669.2 - 1006.4 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
-        661,
-        744
+        662,
+        745
       ],
       "page": null
     },
@@ -107,8 +107,8 @@
       "passage_id": "latestQuarterNetIncome",
       "text": "HDFCBANK.NS Net Income (quarter 2025-06-30): 162,579,100,000 (Yahoo Finance via yfinance).",
       "char_span": [
-        745,
-        835
+        746,
+        836
       ],
       "page": null
     }

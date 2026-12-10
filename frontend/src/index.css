@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@keyframes stockdeck-marquee {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: stockdeck-marquee 38s linear infinite;
+}
+
+.animate-marquee-slow {
+  display: flex;
+  width: max-content;
+  animation: stockdeck-marquee 48s linear infinite;
+}
+
+.marquee-paused,
+.marquee-container:hover .animate-marquee,
+.marquee-container:hover .animate-marquee-slow {
+  animation-play-state: paused;
+}

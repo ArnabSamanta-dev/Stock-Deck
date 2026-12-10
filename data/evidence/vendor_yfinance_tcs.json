@@ -5,7 +5,7 @@
     "url": "https://finance.yahoo.com/quote/TCS.NS",
     "publisher": "Yahoo Finance via yfinance (unofficial)",
     "tier": "tier3_vendor",
-    "retrieved_at": "2026-12-10T04:41:34.468285+00:00",
+    "retrieved_at": "2026-12-10T09:15:30.956579+00:00",
     "published_at": "2026-12-10",
     "ticker": "TCS.NS",
     "filename": null,
@@ -65,7 +65,7 @@
     {
       "doc_id": "vendor_yfinance_tcs",
       "passage_id": "trailingPE",
-      "text": "TCS.NS Trailing P/E ratio: 18.570538 (Yahoo Finance via yfinance, unofficial).",
+      "text": "TCS.NS Trailing P/E ratio: 18.574106 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         383,
         461
@@ -75,7 +75,7 @@
     {
       "doc_id": "vendor_yfinance_tcs",
       "passage_id": "forwardPE",
-      "text": "TCS.NS Forward P/E ratio: 16.672995 (Yahoo Finance via yfinance, unofficial).",
+      "text": "TCS.NS Forward P/E ratio: 16.661165 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         462,
         539
@@ -85,7 +85,7 @@
     {
       "doc_id": "vendor_yfinance_tcs",
       "passage_id": "marketCap",
-      "text": "TCS.NS Market capitalization: 9687428759552 (Yahoo Finance via yfinance, unofficial).",
+      "text": "TCS.NS Market capitalization: 9680555343872 (Yahoo Finance via yfinance, unofficial).",
       "char_span": [
         540,
         625

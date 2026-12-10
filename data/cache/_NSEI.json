@@ -3929,17 +3929,17 @@
   ],
   "quote": {
     "ticker": "^NSEI",
-    "price": 25963.35,
-    "as_of": "2026-12-09T20:38:36.437038441Z",
+    "price": 25761.8,
+    "as_of": "2026-12-10T09:14:37.536862014Z",
     "source": "nse_mcp",
     "is_delayed": true
   },
   "source": "nse_mcp",
   "history_source": "nse_mcp",
   "quote_source": "nse_mcp",
-  "fetched_at": "2026-12-09T20:39:26.639791+00:00",
+  "fetched_at": "2026-12-10T09:15:21.973061+00:00",
   "is_stale": false,
-  "freshness_note": "Live history from nse_mcp fetched at 2026-12-09T20:39:26.639791+00:00; NSE bhavcopy prices are unadjusted; NSE cm market-data quote is delayed ~1-3 minutes.",
+  "freshness_note": "Live history from nse_mcp fetched at 2026-12-10T09:15:21.973061+00:00; NSE bhavcopy prices are unadjusted; NSE cm market-data quote is delayed ~1-3 minutes.",
   "data_quality_notes": [
     "Latest bar date: 2026-12-09 (lags most recent trading day 2026-12-10).",
     "Prices are UNADJUSTED raw NSE bhavcopy data (no split/bonus adjustments)."

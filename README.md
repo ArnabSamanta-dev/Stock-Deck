@@ -23,18 +23,26 @@ An autonomous AI research desk for Indian retail investors that researches compa
    cp .env.example .env
    # Fill in GEMINI_API_KEY and model names in .env
    ```
-4. Seed the local market data cache (optional, recommended before demos):
+4. Seed market data, official evidence, and prewarm caches (recommended before live demos):
    ```bash
    python -m scripts.seed_cache
+   python -m scripts.seed_evidence_all
+   python -m scripts.backtest_quant
+   python -m scripts.prewarm_analysis
    ```
-5. Start the server:
+5. Start the server (serves both the FastAPI backend and the built React UI in `frontend/dist/`):
    ```bash
-   uvicorn app.main:app --reload
+   uvicorn app.main:app --host 127.0.0.1 --port 8000
    ```
 6. Open `http://127.0.0.1:8000` in your browser or check `GET http://127.0.0.1:8000/health`.
-7. Run tests:
+   - For frontend hot-reload development, run `cd frontend && npm run dev` alongside `uvicorn` and open `http://localhost:5173`.
+7. Run the full verification suite:
    ```bash
-   pytest
+   pytest -v
+   python -m scripts.run_redteam --offline
+   python -m scripts.run_redteam --set heldout --offline
+   python -m scripts.run_redteam --set heldout2 --offline
+   cd frontend && npm run build
    ```
 
 ## Data Sources
@@ -73,7 +81,12 @@ Screened claims are independently fact-checked before entering any research thes
 
 ## Models Used
 
-_To be filled in as model integrations are implemented._
+All LLM model names are configured via environment variables in `.env` (see `.env.example`) and routed through the centralized `LLMClient` (`app/llm/client.py`) with token-bucket rate limiting, per-model daily quota tracking, and content-hash caching:
+
+- **Fast Role (`GEMINI_MODEL_FAST`, default `gemini-3.5-flash-lite`):** Used for quarantined claim extraction (`app/agents/screener_llm.py`) and the three debate agents (`BullAgent`, `BearAgent`, `ForensicSkepticAgent` when `DEBATER_MODEL_ROLE=fast`).
+- **Strong Role (`GEMINI_MODEL_STRONG`, default `gemini-3.8-flash`):** Used for claim verification (`app/agents/verifier_llm.py`) and the Chief Research Judge (`app/agents/judge.py`).
+- **Fallback Chain (`GEMINI_FALLBACK_MODELS`, default `gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash,gemini-3.5-flash-lite,gemini-2.5-flash`):** Automatically used when a primary model hits per-minute/daily quota or 5xx availability errors. Each report records `judge_model_tier` and `debaters_model_tier`.
+- **Deterministic Non-LLM Components:** Sanitization, coordination detection, numeric policy-rate & corporate-action verification, FactSheet construction, quant heuristic (`[0.40, 0.60]`), probability calibration (`[0.35, 0.65]` + evidence shrink), output linting, and the entire Risk Engine & Paper Portfolio (`app/risk/`) use **zero LLMs**.
 
 ## AI Coding Assistants Used
 
@@ -81,4 +94,10 @@ _To be filled in as model integrations are implemented._
 
 ## Architecture
 
-_To be filled in as pipeline phases are implemented._
+1. **Market Data Layer (`app/data/`):** Fetches ~1 year of daily OHLCV bars and quotes for `RELIANCE.NS`, `HDFCBANK.NS`, `TCS.NS`, `SUNPHARMA.NS`, and benchmark `^NSEI` in priority order `NSE MCP -> yfinance -> local disk cache`, computing deterministic technical/relative-strength/beta features (`app/data/features.py`) and data-quality notes.
+2. **Quarantined Screening & Coordination (`app/pipeline/sanitizer.py`, `classifier.py`, `coordination.py`, `screener.py`):** Treats all feed/judge-injected text (`title`, `source_label`, `text`) as untrusted data, strips injections/hidden markup, detects near-duplicate coordinated campaigns, and enforces channel-based provenance (`judge_feed` is always `tier5_anonymous_or_user`).
+3. **Verbatim Verification & Scenario Routing (`app/evidence/store.py`, `verifier.py`, `deterministic_verifier.py`, `corporate_action_verifier.py`):** Verifies past/current claims against official RBI, NSE corporate-action, and Q2 FY27 results excerpts using deterministic matchers first and verbatim-by-construction sentence IDs (`S1, S2...`) with an entailment guard second. Forward-looking/hypothetical claims are routed strictly to `scenario_candidates`.
+4. **Fact Sheet, Multi-Agent Debate & Judge (`app/analysis/fact_sheet.py`, `app/agents/debaters.py`, `judge.py`):** Builds a capped, verbatim `FactSheet` (30 facts max) with explicit `evidence_gaps`. `BullAgent`, `BearAgent`, and `ForensicSkepticAgent` argue concurrently from `FactSheet` IDs only; every argument with unknown `fact_ids` or ungrounded numbers is dropped into `dropped_arguments`. The `Judge` synthesizes surviving views into a `Verdict`.
+5. **Calibrated Forecast, Diff & Output Linter (`app/analysis/forecast.py`, `engine.py`, `linter.py`):** Blends Judge and Quant probabilities (`0.75 / 0.25` default), clamps to `[0.35, 0.65]`, applies evidence shrink factors (`0.7x` / `0.8x`), applies unified direction bands (`>=0.55` outperform, `<=0.45` underperform), logs to `data/ledger/forecasts.jsonl`, computes `Diff` with per-item `reason_codes`, and redacts any advisory/guaranteed-return phrasing.
+6. **Deterministic Risk Engine & Paper Portfolio (`app/risk/`):** Starts with `INR 10,00,000` virtual cash (`data/paper_portfolio.json`), enforces whole shares, `0.1%` paper fee, `25%` position cap, `40%` sector cap, `10%` min cash, and no shorting (`limits.py`), proposes inverse-vol + forecast-tilted allocations (`allocator.py`), computes historical VaR/CVaR/correlation/HHI/beta (`metrics.py`), runs 5+ stress scenarios (`stress.py`), and triggers proportional de-risking proposals on `-8%` drawdown breaches (`guard.py`).
+7. **Web UI (`frontend/`):** React + Vite + Tailwind dashboard served by FastAPI (`/`), supporting SSE live progress (`/api/analyze/stream`), live judge feed injection & 5 shock presets, debate/citation/gap inspection, paper-portfolio controls, an EN / हिंदी plain-language explainer, and browser Web Speech API (`window.speechSynthesis`) voice readout.
