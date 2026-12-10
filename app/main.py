@@ -2,6 +2,7 @@
 
 from datetime import datetime, timezone
 from functools import lru_cache
+import os
 from pathlib import Path
 import uuid
 
@@ -408,3 +409,10 @@ def reset_portfolio_endpoint(
 ) -> Portfolio:
     """Reset the paper portfolio to 100% cash (INR 10,00,000)."""
     return risk.reset()
+
+
+if __name__ == "__main__":
+    import uvicorn
+
+    port = int(os.environ.get("PORT", "8000"))
+    uvicorn.run("app.main:app", host="0.0.0.0", port=port)
