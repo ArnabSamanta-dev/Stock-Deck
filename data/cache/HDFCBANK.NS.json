@@ -4455,16 +4455,31 @@
       "volume": 306414268
     }
   ],
-  "quote": null,
+  "quote": {
+    "ticker": "HDFCBANK.NS",
+    "price": 854.0,
+    "as_of": "2026-12-10T12:51:26.696498594Z",
+    "source": "nse_mcp",
+    "is_delayed": true
+  },
   "source": "nse_mcp",
   "history_source": "nse_mcp",
-  "quote_source": null,
-  "fetched_at": "2026-12-10T12:24:12.466498+00:00",
+  "quote_source": "nse_mcp",
+  "fetched_at": "2026-12-10T12:51:53.025290+00:00",
   "is_stale": false,
-  "freshness_note": "Live history from nse_mcp fetched at 2026-12-10T12:24:12.466498+00:00; NSE bhavcopy prices are unadjusted.",
+  "freshness_note": "Live history from nse_mcp fetched at 2026-12-10T12:51:53.025290+00:00; NSE bhavcopy prices are unadjusted; NSE cm market-data quote is delayed ~1-3 minutes.",
   "data_quality_notes": [
     "Latest bar date: 2026-12-10 (matches most recent trading day 2026-12-10).",
     "Prices are UNADJUSTED raw NSE bhavcopy data (no split/bonus adjustments)."
   ],
-  "fundamentals": null
+  "fundamentals": {
+    "market_cap": 13181404577792,
+    "trailing_pe": 18.760984,
+    "forward_pe": 13.923248,
+    "price_to_book": 2.162907,
+    "dividend_yield": 1.49,
+    "fifty_two_week_high": 1006.4,
+    "fifty_two_week_low": 669.2,
+    "currency": "INR"
+  }
 }

@@ -41,6 +41,30 @@ def test_frontend_disclaimers_and_safe_url_helper_present():
     assert "parsed.protocol === 'http:' || parsed.protocol === 'https:'" in market_utils
 
 
+def test_frontend_accessibility_landmarks_labels_and_motion():
+    index_html = (FRONTEND_SRC.parent / "index.html").read_text(encoding="utf-8")
+    index_css = (FRONTEND_SRC / "index.css").read_text(encoding="utf-8")
+    app_jsx = (FRONTEND_SRC / "App.jsx").read_text(encoding="utf-8")
+    risk_jsx = (FRONTEND_SRC / "components" / "PortfolioRiskPanel.jsx").read_text(encoding="utf-8")
+    shock_jsx = (FRONTEND_SRC / "components" / "ShockInjectorPanel.jsx").read_text(encoding="utf-8")
+
+    assert '<html lang="en">' in index_html
+    assert "<title>" in index_html
+    assert "prefers-reduced-motion: reduce" in index_css
+    assert ":focus-visible" in index_css
+
+    for marker in ("<header", "<nav", "<main", "<footer", 'role="tablist"', 'role="tabpanel"'):
+        assert marker in app_jsx, f"Missing landmark/role {marker} in App.jsx"
+
+    for control_id in ("order-ticker", "order-side", "order-qty", "stress-mkt-pct", "stress-rate-bps"):
+        assert f'htmlFor="{control_id}"' in risk_jsx
+        assert f'id="{control_id}"' in risk_jsx
+
+    for control_id in ("shock-title", "shock-source", "shock-text"):
+        assert f'htmlFor="{control_id}"' in shock_jsx
+        assert f'id="{control_id}"' in shock_jsx
+
+
 def test_feed_screen_quarantines_xss_and_prompt_injection():
     client = TestClient(app)
     payload = {

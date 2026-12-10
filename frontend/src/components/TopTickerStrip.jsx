@@ -34,11 +34,11 @@ export function TopTickerStrip({ snapshots, visible, onClose, onReopen }) {
       return (
         <span key={`${prefix}-${item.ticker}`} className="inline-flex items-center gap-2 px-5 text-xs">
           <span className="font-semibold tracking-wide text-slate-900">{item.ticker}</span>
-          <span className="text-slate-500">{item.sector}</span>
+          <span className="text-slate-600">{item.sector}</span>
           {item.price != null ? (
             <span className="font-mono font-medium text-slate-800">₹{item.price.toLocaleString('en-IN')}</span>
           ) : (
-            <span className="font-mono text-slate-400">—</span>
+            <span className="font-mono text-slate-500">—</span>
           )}
           {hasRet && (
             <span className={`font-mono font-semibold ${pos ? 'text-emerald-700' : 'text-rose-700'}`}>

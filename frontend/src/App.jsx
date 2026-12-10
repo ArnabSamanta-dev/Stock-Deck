@@ -317,6 +317,9 @@ export default function App() {
                     placeholder="Report ID"
                     value={lookupRunId}
                     onChange={(e) => setLookupRunId(e.target.value)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Escape') setShowLoadReport(false)
+                    }}
                     className="w-28 rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-xs text-slate-800 placeholder-slate-400 focus:border-indigo-500 focus:outline-none"
                   />
                   <button
@@ -362,16 +365,18 @@ export default function App() {
       </section>
 
       {/* 6. View Switcher */}
-      <div className="mx-auto max-w-7xl px-4 pt-5">
+      <nav className="mx-auto max-w-7xl px-4 pt-5" aria-label="Workspace views">
         <div
           role="tablist"
           aria-label="Workspace sections"
           className="inline-flex rounded-xl border border-slate-200 bg-white p-1.5 shadow-xs"
         >
           <button
+            id="tab-research"
             type="button"
             role="tab"
             aria-selected={activeTab === 'research'}
+            aria-controls="panel-research"
             onClick={() => setActiveTab('research')}
             className={`rounded-lg px-4 py-2 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 ${
               activeTab === 'research'
@@ -382,9 +387,11 @@ export default function App() {
             {lang === 'hi' ? 'शोध, बहस और बाज़ार शॉक' : 'Research, Debate & Market Shocks'}
           </button>
           <button
+            id="tab-portfolio"
             type="button"
             role="tab"
             aria-selected={activeTab === 'portfolio'}
+            aria-controls="panel-portfolio"
             onClick={() => setActiveTab('portfolio')}
             className={`rounded-lg px-4 py-2 text-sm font-semibold transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-600 ${
               activeTab === 'portfolio'
@@ -395,7 +402,7 @@ export default function App() {
             {lang === 'hi' ? 'जोखिम इंजन और पेपर पोर्टफोलियो' : 'Risk Engine & Paper Portfolio'}
           </button>
         </div>
-      </div>
+      </nav>
 
       {/* Main Content */}
       <main className="mx-auto max-w-7xl space-y-6 px-4 py-6">
@@ -406,7 +413,7 @@ export default function App() {
         )}
 
         {activeTab === 'research' ? (
-          <>
+          <div id="panel-research" role="tabpanel" aria-labelledby="tab-research" className="space-y-6">
             <PlainLanguageExplainer
               report={report}
               lang={lang}
@@ -423,15 +430,21 @@ export default function App() {
               report={report}
             />
             <DebateAndVerdictPanel report={report} />
-          </>
+          </div>
         ) : (
-          <PortfolioRiskPanel
-            riskReport={riskReport}
-            onRefresh={refreshPortfolio}
-            analysisRiskBlock={report?.risk_and_portfolio}
-          />
+          <div id="panel-portfolio" role="tabpanel" aria-labelledby="tab-portfolio">
+            <PortfolioRiskPanel
+              riskReport={riskReport}
+              onRefresh={refreshPortfolio}
+              analysisRiskBlock={report?.risk_and_portfolio}
+            />
+          </div>
         )}
       </main>
+
+      <footer className="border-t border-slate-200 bg-white px-4 py-4 text-center text-xs text-slate-600">
+        stockdeck · Paper trading & educational research only · Not SEBI-registered investment advice
+      </footer>
     </div>
   )
 }

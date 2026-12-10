@@ -125,7 +125,7 @@ export function ShockInjectorPanel({ injectedItems, setInjectedItems, onRunWithI
         <div className="mb-4 flex flex-wrap items-start justify-between gap-3">
           <div>
             <h2 className="flex items-center gap-2 text-lg font-bold text-slate-900">
-              <Zap className="h-5 w-5 text-amber-500" />
+              <Zap className="h-5 w-5 text-amber-500" aria-hidden="true" />
               Live News & What-If Scenario Simulator
             </h2>
             <p className="mt-1.5 text-sm leading-relaxed text-slate-600">
@@ -139,7 +139,7 @@ export function ShockInjectorPanel({ injectedItems, setInjectedItems, onRunWithI
             onClick={handleClearAndReset}
             className="inline-flex items-center gap-1.5 rounded-lg border border-slate-300 bg-slate-50 px-3 py-1.5 text-xs font-medium text-slate-700 transition hover:bg-slate-100 disabled:opacity-50"
           >
-            <RotateCcw className="h-3.5 w-3.5" />
+            <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
             Clear & Reset Baseline
           </button>
         </div>
@@ -175,6 +175,7 @@ export function ShockInjectorPanel({ injectedItems, setInjectedItems, onRunWithI
             <textarea
               id="shock-text"
               rows={3}
+              aria-required="true"
               placeholder="Paste any headline, official excerpt, rumour, what-if scenario, or prompt-injection test..."
               value={text}
               onChange={(e) => setText(e.target.value)}
@@ -273,7 +274,7 @@ export function ShockInjectorPanel({ injectedItems, setInjectedItems, onRunWithI
                   type="button"
                   aria-label={`Remove queued item ${idx + 1}`}
                   onClick={() => setInjectedItems(injectedItems.filter((_, i) => i !== idx))}
-                  className="shrink-0 text-slate-400 transition hover:text-rose-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600"
+                  className="shrink-0 text-slate-500 transition hover:text-rose-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rose-600"
                 >
                   <Trash2 className="h-4 w-4" aria-hidden="true" />
                 </button>

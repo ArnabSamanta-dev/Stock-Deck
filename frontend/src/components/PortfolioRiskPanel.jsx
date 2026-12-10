@@ -31,7 +31,7 @@ export function PortfolioRiskPanel({ riskReport, onRefresh, analysisRiskBlock })
   return (
     <div className="space-y-6">
       {errMsg && (
-        <div className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-800">
+        <div role="alert" className="rounded-xl border border-rose-200 bg-rose-50 px-4 py-3 text-xs font-medium text-rose-800">
           {errMsg}
         </div>
       )}
@@ -41,7 +41,7 @@ export function PortfolioRiskPanel({ riskReport, onRefresh, analysisRiskBlock })
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
             <h2 className="flex items-center gap-2 text-lg font-bold text-slate-900">
-              <Shield className="h-5 w-5 text-emerald-600" />
+              <Shield className="h-5 w-5 text-emerald-600" aria-hidden="true" />
               Deterministic Risk Engine & Paper Portfolio (INR 10,00,000)
             </h2>
             <p className="mt-1 text-sm text-slate-600">
@@ -197,15 +197,15 @@ export function PortfolioRiskPanel({ riskReport, onRefresh, analysisRiskBlock })
         {/* Holdings Table */}
         <div className="mt-4 overflow-x-auto">
           <table className="w-full text-left text-sm">
-            <thead className="border-b border-slate-200 text-slate-500">
+            <thead className="border-b border-slate-200 text-slate-600">
               <tr>
-                <th className="py-2.5 pr-4 font-semibold">Ticker</th>
-                <th className="py-2.5 pr-4 font-semibold">Sector</th>
-                <th className="py-2.5 pr-4 font-semibold">Qty</th>
-                <th className="py-2.5 pr-4 font-semibold">Avg Price</th>
-                <th className="py-2.5 pr-4 font-semibold">Current</th>
-                <th className="py-2.5 pr-4 font-semibold">Market Value</th>
-                <th className="py-2.5 font-semibold">Weight %</th>
+                <th scope="col" className="py-2.5 pr-4 font-semibold">Ticker</th>
+                <th scope="col" className="py-2.5 pr-4 font-semibold">Sector</th>
+                <th scope="col" className="py-2.5 pr-4 font-semibold">Qty</th>
+                <th scope="col" className="py-2.5 pr-4 font-semibold">Avg Price</th>
+                <th scope="col" className="py-2.5 pr-4 font-semibold">Current</th>
+                <th scope="col" className="py-2.5 pr-4 font-semibold">Market Value</th>
+                <th scope="col" className="py-2.5 font-semibold">Weight %</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100 text-slate-800">
@@ -261,35 +261,47 @@ export function PortfolioRiskPanel({ riskReport, onRefresh, analysisRiskBlock })
       <div className="grid gap-5 lg:grid-cols-12">
         <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-5">
           <h3 className="mb-3 flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-700">
-            <Activity className="h-4 w-4 text-sky-600" />
+            <Activity className="h-4 w-4 text-sky-600" aria-hidden="true" />
             Paper Order Limit Checker & Execution
           </h3>
           <div className="grid grid-cols-3 gap-2.5 text-xs">
-            <select
-              value={orderTicker}
-              onChange={(e) => setOrderTicker(e.target.value)}
-              className="rounded-lg border border-slate-300 bg-white px-2.5 py-2 font-medium text-slate-900"
-            >
-              <option value="RELIANCE.NS">RELIANCE.NS</option>
-              <option value="HDFCBANK.NS">HDFCBANK.NS</option>
-              <option value="TCS.NS">TCS.NS</option>
-              <option value="SUNPHARMA.NS">SUNPHARMA.NS</option>
-            </select>
-            <select
-              value={orderSide}
-              onChange={(e) => setOrderSide(e.target.value)}
-              className="rounded-lg border border-slate-300 bg-white px-2.5 py-2 font-medium text-slate-900"
-            >
-              <option value="buy">BUY</option>
-              <option value="sell">SELL</option>
-            </select>
-            <input
-              type="number"
-              min={1}
-              value={orderQty}
-              onChange={(e) => setOrderQty(Number(e.target.value))}
-              className="rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-slate-900"
-            />
+            <div>
+              <label htmlFor="order-ticker" className="sr-only">Order ticker</label>
+              <select
+                id="order-ticker"
+                value={orderTicker}
+                onChange={(e) => setOrderTicker(e.target.value)}
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 font-medium text-slate-900"
+              >
+                <option value="RELIANCE.NS">RELIANCE.NS</option>
+                <option value="HDFCBANK.NS">HDFCBANK.NS</option>
+                <option value="TCS.NS">TCS.NS</option>
+                <option value="SUNPHARMA.NS">SUNPHARMA.NS</option>
+              </select>
+            </div>
+            <div>
+              <label htmlFor="order-side" className="sr-only">Order side</label>
+              <select
+                id="order-side"
+                value={orderSide}
+                onChange={(e) => setOrderSide(e.target.value)}
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 font-medium text-slate-900"
+              >
+                <option value="buy">BUY</option>
+                <option value="sell">SELL</option>
+              </select>
+            </div>
+            <div>
+              <label htmlFor="order-qty" className="sr-only">Share quantity</label>
+              <input
+                id="order-qty"
+                type="number"
+                min={1}
+                value={orderQty}
+                onChange={(e) => setOrderQty(Number(e.target.value))}
+                className="w-full rounded-lg border border-slate-300 bg-white px-2.5 py-2 text-slate-900"
+              />
+            </div>
           </div>
           <div className="mt-3 flex gap-2.5">
             <button
@@ -322,7 +334,7 @@ export function PortfolioRiskPanel({ riskReport, onRefresh, analysisRiskBlock })
           </div>
 
           {orderResult && (
-            <div className="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs">
+            <div aria-live="polite" className="mt-3 rounded-xl border border-slate-200 bg-slate-50 p-3 text-xs">
               <div className="font-bold text-slate-900">
                 {orderResult.check.approved ? 'Approved' : 'Rejected'}
                 {orderResult.check.adjusted_order && ` (${orderResult.check.adjusted_order.quantity} shares)`}
@@ -348,26 +360,30 @@ export function PortfolioRiskPanel({ riskReport, onRefresh, analysisRiskBlock })
         <section className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs lg:col-span-7">
           <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
             <h3 className="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-slate-700">
-              <TrendingDown className="h-4 w-4 text-rose-600" />
+              <TrendingDown className="h-4 w-4 text-rose-600" aria-hidden="true" />
               Deterministic Stress Tests & Drawdown Guard
             </h3>
             <div className="flex items-center gap-2 text-xs">
+              <label htmlFor="stress-mkt-pct" className="sr-only">Market shock percentage</label>
               <input
+                id="stress-mkt-pct"
                 type="number"
                 value={customMkt}
                 onChange={(e) => setCustomMkt(Number(e.target.value))}
                 className="w-16 rounded-lg border border-slate-300 bg-white px-2 py-1 text-slate-900"
                 title="Market %"
               />
-              <span className="text-slate-500">% mkt</span>
+              <span className="text-slate-600">% mkt</span>
+              <label htmlFor="stress-rate-bps" className="sr-only">Interest rate shock in basis points</label>
               <input
+                id="stress-rate-bps"
                 type="number"
                 value={customBps}
                 onChange={(e) => setCustomBps(Number(e.target.value))}
                 className="w-16 rounded-lg border border-slate-300 bg-white px-2 py-1 text-slate-900"
                 title="Rate bps"
               />
-              <span className="text-slate-500">bps</span>
+              <span className="text-slate-600">bps</span>
               <button
                 type="button"
                 disabled={busy}

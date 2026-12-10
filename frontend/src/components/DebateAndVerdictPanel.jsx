@@ -88,9 +88,9 @@ export function DebateAndVerdictPanel({ report }) {
   return (
     <div className="space-y-6">
       {degraded_mode?.active && (
-        <div className="rounded-2xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900">
+        <div role="status" className="rounded-2xl border border-amber-300 bg-amber-50 p-5 text-sm text-amber-900">
           <div className="flex items-center gap-2 font-semibold">
-            <AlertTriangle className="h-4 w-4 text-amber-600" />
+            <AlertTriangle className="h-4 w-4 text-amber-600" aria-hidden="true" />
             Rule-Based Fallback Active: {degraded_mode.message}
           </div>
           {degraded_mode.reasons?.length > 0 && (
@@ -103,9 +103,9 @@ export function DebateAndVerdictPanel({ report }) {
       <div className="grid gap-5 lg:grid-cols-12">
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-5">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
+            <h2 className="text-xs font-bold uppercase tracking-wider text-slate-600">
               Calibrated Forecast ({forecast.horizon_weeks}W)
-            </span>
+            </h2>
             <span className={`rounded-full border px-3 py-1 text-xs font-semibold ${DIR_COLOR[forecast.direction]}`}>
               {forecast.direction.toUpperCase()} · {forecast.direction_label}
             </span>
@@ -147,10 +147,10 @@ export function DebateAndVerdictPanel({ report }) {
 
         <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs lg:col-span-7">
           <div className="flex flex-wrap items-center justify-between gap-2">
-            <h3 className="flex items-center gap-2 text-lg font-bold text-slate-900">
-              <Scale className="h-5 w-5 text-indigo-600" />
+            <h2 className="flex items-center gap-2 text-lg font-bold text-slate-900">
+              <Scale className="h-5 w-5 text-indigo-600" aria-hidden="true" />
               Research Verdict
-            </h3>
+            </h2>
           </div>
 
           <p className="mt-3 text-base leading-relaxed text-slate-700">{verdict.rationale}</p>
@@ -178,22 +178,22 @@ export function DebateAndVerdictPanel({ report }) {
       </div>
 
       {/* Three-Way Debate */}
-      <div>
-        <h3 className="mb-3 text-base font-bold text-slate-900">Three-Way Research Debate</h3>
+      <section aria-labelledby="debate-heading">
+        <h2 id="debate-heading" className="mb-3 text-base font-bold text-slate-900">Three-Way Research Debate</h2>
         <div className="grid gap-5 md:grid-cols-3">
           {debate.map((agent) => (
             <div key={agent.agent} className="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs">
               <div className="mb-3 flex items-center justify-between">
                 <div>
-                  <h4 className="text-base font-bold text-slate-900">{agent.agent}</h4>
-                  <span className="text-xs font-medium uppercase tracking-wider text-slate-500">
+                  <h3 className="text-base font-bold text-slate-900">{agent.agent}</h3>
+                  <span className="text-xs font-medium uppercase tracking-wider text-slate-600">
                     {agent.stance}
                   </span>
                 </div>
                 {agent.failed ? (
-                  <XCircle className="h-5 w-5 text-rose-500" />
+                  <XCircle className="h-5 w-5 text-rose-500" aria-hidden="true" />
                 ) : (
-                  <CheckCircle2 className="h-5 w-5 text-emerald-600" />
+                  <CheckCircle2 className="h-5 w-5 text-emerald-600" aria-hidden="true" />
                 )}
               </div>
 
@@ -219,15 +219,15 @@ export function DebateAndVerdictPanel({ report }) {
             </div>
           ))}
         </div>
-      </div>
+      </section>
 
       {/* Verified Claims & Citations (Full Width) */}
       <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-          <h3 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-slate-700">
-            <BookOpen className="h-4 w-4 text-emerald-600" />
+          <h2 className="flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-slate-700">
+            <BookOpen className="h-4 w-4 text-emerald-600" aria-hidden="true" />
             Verified Claims & Citations ({claims.length})
-          </h3>
+          </h2>
           {claims.length > 4 && (
             <button
               type="button"
@@ -246,7 +246,7 @@ export function DebateAndVerdictPanel({ report }) {
             return (
               <div key={idx} className="rounded-xl border border-slate-200 bg-slate-50/60 p-4 text-sm">
                 <div className="flex flex-wrap items-start justify-between gap-3">
-                  <h4 className="font-semibold text-slate-900">{c.claim}</h4>
+                  <h3 className="font-semibold text-slate-900">{c.claim}</h3>
                   {isSafeHttpUrl(c.url) ? (
                     <a
                       href={c.url}
@@ -292,9 +292,9 @@ export function DebateAndVerdictPanel({ report }) {
       {/* Data Limitations & Coverage Notes (Full Width, Below Verified Claims) */}
       <section className="rounded-2xl border border-slate-200 bg-white p-6 shadow-xs">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
-          <h3 className="text-sm font-bold uppercase tracking-wider text-slate-700">
+          <h2 className="text-sm font-bold uppercase tracking-wider text-slate-700">
             Data Limitations & Coverage Notes
-          </h3>
+          </h2>
           <span className="text-xs font-medium text-slate-500">
             {evidence_gaps.length} disclosure(s) for {report.ticker}
           </span>

@@ -24,14 +24,14 @@ const MiniSparkline = memo(function MiniSparkline({ points, positive }) {
 
   if (!coords) {
     return (
-      <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} className="shrink-0" aria-hidden="true">
-        <line x1="2" y1={height / 2} x2={width - 2} y2={height / 2} stroke="#cbd5e1" strokeWidth="1.5" strokeDasharray="3 3" />
+      <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} className="shrink-0" aria-hidden="true" focusable="false">
+        <line x1="2" y1={height / 2} x2={width - 2} y2={height / 2} stroke="#94a3b8" strokeWidth="1.5" strokeDasharray="3 3" />
       </svg>
     )
   }
 
   return (
-    <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} className="shrink-0" aria-hidden="true">
+    <svg width={width} height={height} viewBox={`0 0 ${width} ${height}`} className="shrink-0" aria-hidden="true" focusable="false">
       <polyline fill="none" stroke={stroke} strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" points={coords} />
     </svg>
   )
@@ -68,15 +68,15 @@ export function LiveTrendsStrip({ snapshots, selectedTicker, onSelectTicker, onR
           <div className="flex min-h-[42px] items-start justify-between gap-2">
             <div className="min-w-0">
               <div className="truncate text-sm font-bold leading-tight text-slate-900">{c.ticker}</div>
-              <div className="mt-0.5 truncate text-xs leading-tight text-slate-500">{c.sector}</div>
+              <div className="mt-0.5 truncate text-xs leading-tight text-slate-600">{c.sector}</div>
             </div>
             {has4w && (
               <span
                 className={`inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold ${
-                  pos4w ? 'bg-emerald-50 text-emerald-700' : 'bg-rose-50 text-rose-700'
+                  pos4w ? 'bg-emerald-50 text-emerald-800' : 'bg-rose-50 text-rose-800'
                 }`}
               >
-                {pos4w ? <TrendingUp className="h-3 w-3" /> : <TrendingDown className="h-3 w-3" />}
+                {pos4w ? <TrendingUp className="h-3 w-3" aria-hidden="true" /> : <TrendingDown className="h-3 w-3" aria-hidden="true" />}
                 {pos4w ? `+${c.ret4w.toFixed(1)}%` : `${c.ret4w.toFixed(1)}%`} 4W
               </span>
             )}
@@ -92,7 +92,7 @@ export function LiveTrendsStrip({ snapshots, selectedTicker, onSelectTicker, onR
                   1W {pos1w ? `+${c.ret1w.toFixed(2)}%` : `${c.ret1w.toFixed(2)}%`}
                 </div>
               ) : (
-                <div className="mt-1 text-xs text-slate-400">Daily close</div>
+                <div className="mt-1 text-xs text-slate-600">Daily close</div>
               )}
             </div>
             <MiniSparkline points={c.sparkline} positive={pos4w} />
