@@ -1,4 +1,4 @@
-# promptwaves
+# StockDeck
 
 An autonomous AI research desk for Indian retail investors that researches companies, debates bull/bear/skeptic theses, commits to calibrated forecasts with passage-level citations, rejects manipulation, manages a deterministic paper portfolio, and explains its findings in plain language.
 
